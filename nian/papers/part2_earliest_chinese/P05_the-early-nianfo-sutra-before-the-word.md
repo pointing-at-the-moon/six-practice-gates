@@ -16,7 +16,7 @@ canonical_source:
   - "AN6.10"
   - "T13n0418"
   - "T15n0602"
-  - "T15n0613"
+  - "T15n0614"
   - "T15n0618"
   - "T17n0784"
   - "T17n0801"
@@ -190,7 +190,7 @@ First- and second-century Luoyang was a translation-workshop ecosystem where sev
 
 **Downstream of the T0784 lineage (ethical register)**: This register emphasizes ethical reminder, long-term continuity, and portability across walking-standing-sitting-lying. Its downstream trajectory can be traced to the mature Pure Land name-recitation—Tanluan (曇鸞), Daochuo (道綽), and Shandao's (善導) argument that "even ordinary beings, by reciting the Name, enter the Reward-Land" (covered in NIAN P20, P22); Yunqi Zhuhong (雲棲祩宏) and Ouyi Zhixu's (蕅益智旭) late-Ming *niànfó* discourse (NIAN P24); and, in Japan, Hōnen's and Shinran's Other-Power schools. The core tenor of this register—that a layperson, a laboring person with no leisure for meditation, an elder on their deathbed, can all participate in the heart of the Dharma by the simple act of *niàn*—has its source precisely in early vocabulary such as *cháng niàn dào* and *zhíxīn niàn dào* in T0784.
 
-**Downstream of the T0602 lineage (technical register)**: This register emphasizes breath-technique, step-by-step operations, and detailed calibration of meditative states. Its downstream trajectory flows into meditation-manuals such as Kumārajīva's *Zuo-chán Sānmèi Jīng* (坐禪三昧經, T0613, one of NIAN P06's comparative sources) and Buddhabhadra's *Dámóduōluó chán jīng* (達摩多羅禪經, T0618), ultimately merging into the meditative lineages that informed Tiantai *zhǐguān* and the pre-Fifth-Patriarch Chan meditative stream. Image-contemplation *niànfó* (from T0418 *Pratyutpanna-samādhi Sūtra* to the sixteen contemplations of the *Contemplation Sūtra*) also lies on the extension of this technical register—the object shifts from breath to Buddha-image, but the technical posture of "detailed calibration of a specific meditative object" is continuous.
+**Downstream of the T0602 lineage (technical register)**: This register emphasizes breath-technique, step-by-step operations, and detailed calibration of meditative states. Its downstream trajectory flows into meditation-manuals such as Kumārajīva's *Zuo-chán Sānmèi Jīng* (坐禪三昧經, T0614, one of NIAN P06's comparative sources) and Buddhabhadra's *Dámóduōluó chán jīng* (達摩多羅禪經, T0618), ultimately merging into the meditative lineages that informed Tiantai *zhǐguān* and the pre-Fifth-Patriarch Chan meditative stream. Image-contemplation *niànfó* (from T0418 *Pratyutpanna-samādhi Sūtra* to the sixteen contemplations of the *Contemplation Sūtra*) also lies on the extension of this technical register—the object shifts from breath to Buddha-image, but the technical posture of "detailed calibration of a specific meditative object" is continuous.
 
 **The register location of the third stream—reality-recollection *niànfó* (*shíxiàng niànfó* 實相念佛)**: Reality-recollection *niànfó* (a concept that developed out of the synthesis among Tiantai, Chan, and the three late-Ming masters; covered in NIAN P21, P23) is neither a simple extension of T0784's ethical track nor of T0602's technical track, but a **synthesis** of the two: it takes the long-term ethical continuity as its base, adds the metaphysical dimension of Mahāyāna emptiness-discourse, and shifts the object from a concrete Buddha-body to the reality-itself of all dharmas. The historical possibility of this synthesis was precisely that China already had, from the earliest period, both registers coexisting.
 
