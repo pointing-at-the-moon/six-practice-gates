@@ -22,7 +22,7 @@ May my kinfolk, on my account, be born after death in a good destination, among 
 
 May I cut the three fetters and realize the first fruit—never again to fall to the evil destinies, with at most seven more rounds among gods and humans before the end of suffering. Further up: may I be a once-returner; may I not return to this world. All the way to the ladder's crown:
 
-> "Monk, may I, with the taints exhausted, attain the taintless, the liberation of mind and the liberation by wisdom."
+> "Monk, may I … with the taints exhausted, attain the taintless, the liberation of mind and the liberation by wisdom."
 
 May every affliction be forever exhausted, mind and wisdom utterly freed—the station of the arahant, the highest rung of this ladder.
 
