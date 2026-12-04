@@ -150,7 +150,7 @@ And all of this is still only the *gate* of phenomenal repentance, not its summi
 
 [^10]: Mv IV, SuttaCentral `pli-tv-kd4:1.13` (*vassaṁvuṭṭhānaṁ bhikkhūnaṁ* — monks who have completed the rains invite by the three matters).
 
-[^11]: *Dharmaguptaka Vinaya*, fascicles 35 and 58, no. 1428 ("recite on the *uposatha* day"; "the fourteenth, the fifteenth, the first of the month"; "the fortnightly recitation"); *Sarvāstivāda Vinaya*, fascicle 35, no. 1435 ("fortnight by fortnight the Pātimokkha is to be recited").
+[^11]: *Dharmaguptaka Vinaya*, fascicles 35 and 58, no. 1428 ("recite on the *uposatha* day"; "the fourteenth, the fifteenth, the first of the month"; "the fortnightly recitation"); *Sarvāstivāda Vinaya*, fascicle 22, no. 1435 ("fortnight by fortnight the Pātimokkha is to be recited").
 
 [^12]: Mv II *Uposathakkhandhaka*, SuttaCentral `pli-tv-kd2`.
 
