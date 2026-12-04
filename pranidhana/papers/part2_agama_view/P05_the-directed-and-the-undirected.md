@@ -60,7 +60,7 @@ The Āgamas contain a discourse whose very title is "aspiration." The *Madhyamā
 >
 > "Monk, may I, with the three fetters exhausted, become a stream-enterer…"
 >
-> "Monk, may I, with the taints exhausted, attain the taintless, the liberation of mind and the liberation by wisdom."
+> "Monk, may I … with the taints exhausted, attain the taintless, the liberation of mind and the liberation by wisdom."
 
 The ladder begins by wishing kinfolk a good rebirth among the gods; its middle reaches for the first fruit of stream-entry and on to the cutting of the five lower fetters; its summit reaches for the final destruction of the taints, the twofold liberation of mind and wisdom. What is worth noticing is that, from first to last, the grammar is one and the same: "may I." The mind that aspires is never exchanged for another; only the object aspired-to is exchanged, and that object climbs rung by rung—from the felicities of the human and heavenly realms up to the taintless extinction of nibbāna. A discourse named for "aspiration" has, with its own hand, laid aspiration out as a continuous incline running from the seeking of existence to the seeking of the taintless. This is the most complete single stretch of canonical ground for the "spectrum" claim of this paper.
 

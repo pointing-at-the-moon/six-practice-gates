@@ -103,7 +103,7 @@ If Vasubandhu establishes the vow's *rank* (first among the three excellences), 
 
 Chengguan makes a bolder claim still, pushing the reach of this spine to its limit:
 
-> "…the ten vows do not exceed these ten… the vow to attain perfect awakening subsumes the twelve great vows of Bhaiṣajyaguru; the vow to purify the land subsumes the forty-eight vows of Amitābha, and so on."[^6]
+> "…these ten vows then gather in everything without remainder. The vow to attain perfect awakening, for instance, subsumes the twelve great vows of Bhaiṣajyaguru; the vow to purify the land subsumes the forty-eight vows of Amitābha, and so on. Thus all the vows of this sūtra and of other sūtras do not go beyond these ten."[^6]
 
 The sense is that the various famous great vows of the Buddhist tradition all fall within the compass of these ten. Bhaiṣajyaguru's twelve great vows can be subsumed under the tenth, the "vow to attain perfect awakening"; Amitābha's forty-eight vows can be subsumed under the "vow to purify buddha-lands." Chengguan here establishes the ten vows of the Ground of Joy as the master-thread of every buddha-vow: however richly the later texts and buddhas may vow, the structure is nothing but these ten vow-gates. If Vasubandhu's "one vow generates myriad retinue-vows" speaks of a single bodhisattva's net of vows, Chengguan's "the ten vows do not exceed these ten" speaks of the whole ocean of Buddhist vows—the one propagating inward, the other gathering outward. Together they fix these ten as the universal spine by which a vow is a vow at all.
 
