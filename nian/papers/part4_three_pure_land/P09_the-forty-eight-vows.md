@@ -128,7 +128,7 @@ A comparison of T0362 with T0360 reveals several representative splits and addit
 
 *T0362's vow four splits into T0360's vows seventeen and eighteen.* T0362 combines "name-fame in the eight directions" + "praise of virtue" + "beings who hear the name rejoicing and coming to be born." T0360 separates these into vow 17 ("all buddhas praise my name" — infrastructure for name-circulation) and vow 18 ("beings of the ten directions, with sincere joyful faith … even ten recollections" — explicit access). In T0362 the circulation and the reception are fused in one vow; T0360 separates them and further specifies access through the counting unit of *nài zhì shí niàn* (even ten recollections).
 
-*T0362's vow fifteen ("purple-magnetic gold color + thirty-two marks") splits into T0360's vows three and twenty-one.* T0360 separates body-color (true gold color) from body-marks (the thirty-two great-person marks) into two distinct vows.
+*T0362's vow fifteen ("burnished purple-gold color + thirty-two marks") splits into T0360's vows three and twenty-one.* T0360 separates body-color (true gold color) from body-marks (the thirty-two great-person marks) into two distinct vows.
 
 Beyond granularization, T0360 adds **whole new categories**:
 

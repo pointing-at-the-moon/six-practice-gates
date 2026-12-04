@@ -135,7 +135,7 @@ T0361's 24-vow system is shorter than T0360's 48-vow system, but the architectur
 
 *Fó shuō Āmítuó sānyé sānfó sàlóu fó tán guòdù réndào jīng* 佛說阿彌陀三耶三佛薩樓佛檀過度人道經, translated in the Wu kingdom by the Yuezhi lay translator Zhi Qian 支謙, two fascicles, *Taishō* vol. 12 no. 362, dating to approximately the early third century. It is another Chinese translation from the same *Sukhāvatīvyūha* text-family as T0361. The narrative structure runs closely parallel; Ānanda's question is almost word-for-word shared with T0361:
 
-> "One should only recollect the past buddhas, the future buddhas, and the buddhas of the other quarters now presently teaching the Dharma."[^10]
+> "The Buddha must now be recollecting, alone, the buddhas already past, the buddhas yet to come, and the buddhas now present in the buddha-lands of the other quarters."[^10]
 
 T0362's existence confirms that T0361 is not a solitary witness: the same Sukhāvatī proto-cosmology was rendered at least twice in the Chinese translation workshops of the second and third centuries, forming a stable early text-cluster. The number of vows varies slightly between T0361 and T0362 (across recensions, from 24 to 26), and T0360 eventually settles on 48. But **the core structure is consistent**: Dharmākara is shown many buddha-fields, selects from them, constructs his own field, and makes his vows in the conditional-vow format.
 
@@ -308,7 +308,7 @@ A structural completion of buddha-field ontology has taken place. In Luoyang in 
 
 [^7]: T0361, fascicle 1. Dharma-Treasury (*Fǎbǎozàng* 法寶藏, an early Chinese form of *Dharmākara*, also given as *Tánmójiāliú* 曇摩迦留) makes this request of the buddha Lokeśvararāja (*Shìráo-wáng* 世饒王; later rendered in T0360 as *Shìzìzàiwáng* 世自在王). T0362 (Zhi Qian) contains a structurally parallel request; T0360 develops it into a longer dialogic passage; the Sanskrit *Sukhāvatīvyūha* has the corresponding scene.
 
-[^8]: T0361, fascicle 1. Lokeśvararāja's canonical statement of the enumeration of the 210 billion buddha-fields for Dharma-Treasury. The corresponding passage in T0362 is slightly different; T0360 subsequently expands the number to "210 billion buddha-lands." This passage is the core citation of §3.3.
+[^8]: T0361, fascicle 1. Lokeśvararāja's canonical statement of the enumeration of the 210 billion buddha-fields for Dharma-Treasury. The corresponding passage in T0362 is slightly different; T0360 reads "210 billion buddha-lands" (*zhū fó chàtǔ* 諸佛剎土) at the corresponding place: the number is the same, and only the wording differs. This passage is the core citation of §3.3.
 
 [^9]: T0361, fascicle 1, vows (1) and (2) of the twenty-four. The conditional-vow format ("if this vow is not fulfilled, I shall not become a buddha") runs through all twenty-four vows and is the skeleton format of the Amitābha vow-family; in T0360's forty-eight-vow version the format is preserved, expanded, and refined, but the syntax is continuous.
 
