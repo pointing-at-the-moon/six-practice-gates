@@ -11,6 +11,7 @@ part_number: 8
 date: "2026-05-14"
 version: "1.0"
 canonical_source:
+  - "T07n0220e"
   - "T08n0223"
   - "T08n0232"
   - "T08n0235"
@@ -117,9 +118,9 @@ This worldly / world-transcending bipartition is the Prajñāpāramitā upstream
 
 > "If someone took, as an act of giving, a heap of the seven treasures equal to all the kings of Mount Sumeru in the great trichiliocosm; and if another person, taking from this *Prajñāpāramitā Sūtra* even so much as a four-line verse, received and upheld, read and recited, and expounded it for others — the former's merit would not amount to a hundredth part, nor to a part in a hundred-thousand-myriad-koṭi, nor even to a part such as counting or analogy can reach."[^7]
 
-This is precisely the Prajñāpāramitā forerunner of the eightfold comparison of "not amounting to a hundredth part" in fascicle forty. But "to expound for others" is not equivalent to the "dharma-offering" of fascicle forty of the *Avataṃsaka* — this equation cannot be drawn directly. The standardization of "dharma-offering" as a translation term was completed only gradually across the three stages of the Prajñāpāramitā literature, the *Upadeśa*, and the Huayan; and the explicit formula "among all offerings, the dharma-offering is supreme" — searched throughout the three principal Prajñāpāramitā translations, the *Diamond Sūtra*, the Larger Prajñāpāramitā, and the great *Mahāprajñāpāramitā-sūtra* — registers no hit.
+This is precisely the Prajñāpāramitā forerunner of the eightfold comparison of "not amounting to a hundredth part" in fascicle forty. But "to expound for others" is not equivalent to the "dharma-offering" of fascicle forty of the *Avataṃsaka* — this equation cannot be drawn directly. The standardization of "dharma-offering" as a translation term was completed only gradually across the three stages of the Prajñāpāramitā literature, the *Upadeśa*, and the Huayan; and the eight-character fixed formula "among all offerings, the dharma-offering is supreme" (諸供養中，法供養最) — searched throughout the three principal Prajñāpāramitā translations, the *Diamond Sūtra*, the Larger Prajñāpāramitā, and the great *Mahāprajñāpāramitā-sūtra* — registers no hit as a complete formula. Near-equivalents, however, are already present in the Prajñāpāramitā corpus: the Sixth Assembly of Xuanzang's *Mahāprajñāpāramitā-sūtra* has, in fascicle 572, "the dharma-offering is called the true offering; among all offerings it is foremost, and material offerings cannot compare with it" (法供養者名真供養，諸供養中最為第一，資財供養所不能比) and "offering by way of the Dharma is foremost" (以法供養最為第一), and, in fascicle 573, "therefore the dharma-offering is foremost" (故法供養最為第一) (T07n0220e, pp. 0957b02–03, 0957b12, 0963b20) — a translation earlier than that of the Tripiṭaka master Prajñā.
 
-It is a translation-term creation by the Jin-Tang Huayan translation bureau (the Tripiṭaka master Prajñā presiding from 795 to 798 CE) after its integration of the Prajñāpāramitā literature with the *Mahāprajñāpāramitā-upadeśa*, and not the direct translation of some single Indian original. To set out this translation-term provenance clearly is to forestall the reader's mistaking this formula for an Indian inheritance.
+What the Jin-Tang Huayan translation bureau (the Tripiṭaka master Prajñā presiding from 795 to 798 CE) created, after its integration of the Prajñāpāramitā literature with the *Mahāprajñāpāramitā-upadeśa*, is therefore limited to the wording of this eight-character formula, which is not the direct translation of some single Indian original; the teaching that the dharma-offering is foremost was already present in the Prajñāpāramitā corpus. To set out this translation-term provenance clearly is to forestall the reader's mistaking this eight-character formula for an Indian inheritance.
 
 ---
 
@@ -332,6 +333,7 @@ Lamotte, Étienne. *Le Traité de la Grande Vertu de Sagesse de Nāgārjuna (Mah
 | Bodhisattvas chapter | *Vimalakīrti-nirdeśa*, fascicle 1 | T0475 | Kumārajīva |
 | Four-Embracing chapter | *Mahāprajñāpāramitā-sūtra* (大品般若) | T0223 | Kumārajīva |
 | *Vajracchedikā* | *Diamond Sūtra* | T0235 | Kumārajīva |
+| *Mahāprajñāpāramitā-sūtra*, Sixth Assembly | *Mahāprajñāpāramitā-sūtra* (大般若經), fascicles 572 and 573 | T07n0220e | Xuanzang |
 | *Mañjuśrīparipṛcchā* | *Mañjuśrīparipṛcchā-prajñāpāramitā-sūtra* | T0232 | Mandrasena, trans. |
 | *Dazhidulun* | *Mahāprajñāpāramitā-upadeśa*, fascicles 11, 33, 49 | T1509 | Nāgārjuna attrib. / Kumārajīva trans. |
 | *Platform Sūtra* | *Platform Sūtra of the Sixth Patriarch's Dharma-Jewel* | T2008 | Zongbao (comp.) |
