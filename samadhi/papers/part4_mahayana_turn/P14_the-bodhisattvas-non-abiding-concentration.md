@@ -132,7 +132,7 @@ Those few words very nearly gather the whole proposition into themselves. A wing
 
 And by what is this non-abiding sustained? The thirty-sixth fascicle of the *Mahāprajñāpāramitā-śāstra* gives the most direct answer of all, a sharply drawn double brake. The treatise says: if the bodhisattva is **without** the power of skillful means, he goes straight to nirvāṇa (one foot into quiescence, and from there no coming out); if he **has** the power of skillful means, then out of a mind of compassion he can turn the mind back and re-arise, re-arise wholesome activity, and **does not take nirvāṇa**:
 
-> Without the power of skillful means … he goes straight to nirvāṇa; if he has the power of skillful means … out of a mind of compassion, he re-arises wholesome activity and does not take nirvāṇa.[^11]
+> Without the power of skillful means, he enters the three gates of liberation and goes straight to nirvāṇa; if he has the power of skillful means, he abides in the three gates of liberation and sees nirvāṇa, yet out of a mind of compassion he is able to turn his mind back and arise again.[^11]
 
 "Turning the mind back and re-arising" is the engine of this whole face of "not realizing the reality-limit." The mind has reached the very threshold of sinking into nirvāṇa, and at the last instant great compassion and skillful means *turn* it back, re-arising the thought, re-entering the work of delivering beings. The bird does not rest in space precisely because its wings (skillful means) never stop moving.
 
