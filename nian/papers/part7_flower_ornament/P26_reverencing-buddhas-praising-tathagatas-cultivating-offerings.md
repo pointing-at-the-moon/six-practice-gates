@@ -401,7 +401,7 @@ To close, the central couplets of the verse-section across vows one, two, and th
 
 [^33]: T47n1980 Shandao, *Verses for the Six Times of Reverence-Praise*, fascicle 1, opening preface section.
 
-[^34]: T46n1941 Zhiyi, *Lotus Samādhi Repentance Liturgy*, fascicle 1, T46.0949c12–19.
+[^34]: T46n1941 Zhiyi, *Lotus Samādhi Repentance Liturgy*, fascicle 1, T46.0950a17–20.
 
 [^35]: T1753 Shandao, *Commentary on the Sūtra of the Visualization of the Buddha of Immeasurable Life*, fascicle 4, the section *Sǎn-shàn yì*'s exposition of *deep mind*.
 

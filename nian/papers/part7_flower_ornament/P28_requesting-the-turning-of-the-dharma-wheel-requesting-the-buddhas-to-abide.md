@@ -333,7 +333,7 @@ A further open question is offered to the reader: does the *twin-mirror narrativ
 
 [^3]: T0007 *Mahāparinirvāṇa Sūtra* (大般涅槃經, three-fascicle recension), translated by Faxian; compare T0001 *Dīrgha-āgama* fascicles two-to-three *Mahāparinirvāṇa* chapter, translated by Buddhayaśas and Zhu Fonian. The phrase *"the gate of inviting" / "opening the gate of request"* (可請之門 / 開勸請門) is the early-narrative reverse-anchor for vow seven's preemptive-correction structure.
 
-[^4]: T0262 *Saddharmapuṇḍarīka-sūtra* fascicle five *Tathāgata's Lifespan* chapter (translated by Kumārajīva, T09n0262, 0042b16). *"Ever-abiding and not extinguishing"* is the first of three textual confirmations of vow seven's doctrinal grounding; the *dharma-kāya*'s ever-abiding is vow seven's doctrinal ground.
+[^4]: T0262 *Saddharmapuṇḍarīka-sūtra* fascicle five *Tathāgata's Lifespan* chapter (translated by Kumārajīva, T09n0262, 0042c20–21). *"Ever-abiding and not extinguishing"* is the first of three textual confirmations of vow seven's doctrinal grounding; the *dharma-kāya*'s ever-abiding is vow seven's doctrinal ground.
 
 [^5]: T0262 *Saddharmapuṇḍarīka-sūtra* fascicle six *Spiritual Powers* chapter. The single-line passage co-locates *attainment of enlightenment / turning the dharma-wheel / parinirvāṇa* at the same place — the strongest internal evidence within the *sūtra* for the unity of vows six and seven as two faces of a single cosmic event.
 
@@ -367,7 +367,7 @@ A further open question is offered to the reader: does the *twin-mirror narrativ
 
 [^20]: X05n0229 line approximately 5520 region. The threefold-truth reconciliation is Zongmi's response to the question *"if the buddha is fundamentally ever-abiding, why should one further request him to abide?"*. The line *"the still-and-luminous is itself the abiding-in-the-world that is parinirvāṇa"* anticipates the *Mahāyāna-saṃgraha*'s *non-abiding nirvāṇa* (*apratiṣṭhita-nirvāṇa*) formulation.
 
-[^21]: T0262 fascicle five *Tathāgata's Lifespan* chapter (translated by Kumārajīva, T09n0262, 0042b16). The first textual confirmation of vow seven's doctrinal grounding — the *dharma-kāya*'s ever-abiding as the ground of the present paper's *requesting the buddhas to abide*.
+[^21]: T0262 fascicle five *Tathāgata's Lifespan* chapter (translated by Kumārajīva, T09n0262, 0042c20–21). The first textual confirmation of vow seven's doctrinal grounding — the *dharma-kāya*'s ever-abiding as the ground of the present paper's *requesting the buddhas to abide*.
 
 [^22]: T0262 fascicle six *Spiritual Powers* chapter. *Attaining enlightenment, turning the dharma-wheel, entering parinirvāṇa* are co-located at one place — vow six and vow seven shown at the level of the *sūtra*'s text itself as two faces of a single cosmic event. The buddha's cosmic-scale presence is the joint ground of both vows.
 

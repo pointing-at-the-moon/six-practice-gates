@@ -400,7 +400,7 @@ Nine words open nine small doors; the six recollections open six larger doors; t
 
 [^14]: *Mahāprajñāpāramitā-śāstra* fascicle 22, T1509 (T25, p. 226b). Kumārajīva. Original: "There are four kinds of deities: nominal deities, deities by birth, pure deities, and pure deities by birth. The pure deities are the noble persons born among humans. The pure deities by birth are the noble persons born within the three realms of deities." This restructuring lays the ontological foundation for the Mahāyāna conception of buddha-fields.
 
-[^15]: *Mahāprajñāpāramitā-śāstra* fascicle 22, T1509 (T25, p. 228b). Kumārajīva. Original: "A bodhisattva-mahāsattva, abiding non-abidingly in the perfection of wisdom, should accomplish the perfection of giving … should accomplish the eight recollections, because [the object] is unobtainable." The two seals "abiding non-abidingly" and "because [the object] is unobtainable" function as structural markers of bodhisattva eight-recollection practice and operate throughout the Mahāyāna recollection-of-the-Buddha unfolding across NIAN Parts III–VIII.
+[^15]: *Mahāprajñāpāramitā-śāstra* fascicle 22, T1509 (T25, p. 228c). Kumārajīva. Original: "A bodhisattva-mahāsattva, abiding non-abidingly in the perfection of wisdom, should accomplish the perfection of giving … should accomplish the eight recollections, because [the object] is unobtainable." The two seals "abiding non-abidingly" and "because [the object] is unobtainable" function as structural markers of bodhisattva eight-recollection practice and operate throughout the Mahāyāna recollection-of-the-Buddha unfolding across NIAN Parts III–VIII.
 
 ---
 

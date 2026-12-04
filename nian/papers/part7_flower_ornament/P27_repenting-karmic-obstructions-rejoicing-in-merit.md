@@ -375,7 +375,7 @@ Repentance and rejoicing-along are the *karma dyad* — one wing toward one's ow
 
 [^5]: AN 8.36 *Puññakiriyavatthusutta* (PTS *AN* IV 241–243). The three meritorious-action-bases are *dāna* (giving), *sīla* (precept-keeping), and *bhāvanā* (cultivation). The commentarial-layer expansion into the *dasa-puññakiriyavatthu* (ten meritorious-action-bases) is found in the *Dīgha-aṭṭhakathā* and parallels, adding *apaciti* (paying respect), *veyyāvacca* (rendering service), *pattidāna* (giving the attained), *anumodanā* (rejoicing-along), *desanā* (teaching the dharma), *savana* (hearing the dharma), and *diṭṭhujukamma* (rectifying view). Samantabhadra's vow five's *anumodanā* is the third tier of this elevation: the canonical three-base list → the commentarial ten-base list → the Mahāyāna ten great vows.
 
-[^6]: T16n0663 *Sūtra of Golden Light: Chapter on Repentance*, translated by Dharmakṣema, fascicle one, 0337b29-c05. See §V.3 below for the register-shift treatment.
+[^6]: T16n0663 *Sūtra of Golden Light: Chapter on Repentance*, translated by Dharmakṣema, fascicle one, 0337b05-07. See §V.3 below for the register-shift treatment.
 
 [^7]: T10n0293 fascicle forty, CBETA approx. T10.0847a region.
 
