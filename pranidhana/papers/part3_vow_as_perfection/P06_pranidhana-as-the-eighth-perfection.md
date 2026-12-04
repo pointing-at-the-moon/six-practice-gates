@@ -193,13 +193,13 @@ This section marks four readings into which it is easy to slip (❌ for distorti
 
 [^4]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle 38, chapter on the Ten Grounds, the eighth Immovable Ground, translated by Śikṣānanda (Tang), Taishō vol. 10, No. 279, p. 201a. "Predominant" denotes preeminence, special manifestness, not exclusive solitary practice; the latter clause, "it is not that the remaining perfections are not practiced, but that they are practiced according to capacity and measure," is a guarding clause and must be read together with the first.
 
-[^5]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle 38, chapter on the Ten Grounds, the eighth Immovable Ground, Taishō vol. 10, No. 279, p. 199a. This is the passage in which the buddhas, by the power of his original vow, rouse the eighth-ground bodhisattva who has entered effortlessness and a quietude close to nirvāṇa.
+[^5]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle 38, chapter on the Ten Grounds, the eighth Immovable Ground, Taishō vol. 10, No. 279, p. 199b. This is the passage in which the buddhas, by the power of his original vow, rouse the eighth-ground bodhisattva who has entered effortlessness and a quietude close to nirvāṇa.
 
 [^6]: *Cheng weishi lun*, fascicle 9, composed by Dharmapāla and others, translated by Xuanzang (Tang), Taishō vol. 31, No. 1585, p. 51b.
 
 [^7]: *Cheng weishi lun*, fascicle 9, Taishō vol. 31, No. 1585, pp. 51b–c. The "seven excellences" are the seven conditions of embrace by which the Yogācāra masters establish a perfection; the closing phrase "does not cross to the far shore" is the native-gloss warrant for the paper's claim that "*pāramitā* = crossing to the far shore."
 
-[^8]: *Mahāyāna-saṃgraha*, fascicle 2, composed by Asaṅga, translated by Xuanzang (Tang), Taishō vol. 31, No. 1594, p. 146a. "To draw in… the excellent conditions to come" states the office of vow in drawing forward the supporting conditions of future practice.
+[^8]: *Mahāyāna-saṃgraha*, fascicle 3 (the final fascicle, 卷下), composed by Asaṅga, translated by Xuanzang (Tang), Taishō vol. 31, No. 1594, p. 146a. "To draw in… the excellent conditions to come" states the office of vow in drawing forward the supporting conditions of future practice.
 
 ---
 

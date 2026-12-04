@@ -172,7 +172,7 @@ What this paper can place in the reader's hands is one thing only: in that sente
 
 [^4]: *Avataṃsaka Sūtra* (*Mahāvaipulya-buddhāvataṃsaka-sūtra*, eighty-fascicle recension), Chapter on the Manifestation of the Tathāgata, trans. Śikṣānanda (Tang); Taishō vol. 10, No. 279, p. 0273c.
 
-[^5]: *Mahāprajñāpāramitā-śāstra*, fascicle 5; Taishō vol. 25, No. 1509, pp. 0108b–c. The figure "merit is the ox, the vow is the charioteer" occurs in a context concerning the vow-power required to "adorn a buddha-field"; the present paper borrows it to show transference-and-vow as the pivot directing merit, and does not extend it to a general theory of transference beyond its reach.
+[^5]: *Mahāprajñāpāramitā-śāstra*, fascicle 7; Taishō vol. 25, No. 1509, pp. 0108b–c. The figure "merit is the ox, the vow is the charioteer" occurs in a context concerning the vow-power required to "adorn a buddha-field"; the present paper borrows it to show transference-and-vow as the pivot directing merit, and does not extend it to a general theory of transference beyond its reach.
 
 [^6]: *Mahāprajñāpāramitā-śāstra*, fascicle 81; Taishō vol. 25, No. 1509, p. 0626a.
 

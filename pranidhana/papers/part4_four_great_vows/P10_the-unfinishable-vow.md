@@ -171,11 +171,11 @@ This section marks four misreadings into which one easily slips (❌ for a swerv
 
 [^ksama]: Whether "vowing though one knows beings cannot be ferried to the end" falls into a Sisyphean futility — this emotional worry has been met head-on in this series' volume on repentance (see KṢAMĀ, Part III, the paper on Samantabhadra's repentance of karmic obstructions). Its gist: the boundlessness of the object is not a shortfall in me, and the phrase "without weariness" has already disproven the presupposition of "wasted effort" in advance. This paper takes its conclusion without rebuilding its argument, and treats here the positive question of "what structure an ever-unfinished vow is."
 
-[^1]: *Mohe Zhiguan*, fascicle 6, expounded by Zhiyi and recorded by Guanding, Taishō vol. 46, No. 1911, p. 0056a12–17. This passage restates the Four Vows under the Perfect-Teaching horizon of "all dharmas are emptiness," vowing though the object is like empty space — the locus classicus of the "uncontrived Four Vows."
+[^1]: *Mohe Zhiguan*, fascicle 5, expounded by Zhiyi and recorded by Guanding, Taishō vol. 46, No. 1911, p. 0056a12–17. This passage restates the Four Vows under the Perfect-Teaching horizon of "all dharmas are emptiness," vowing though the object is like empty space — the locus classicus of the "uncontrived Four Vows."
 
-[^2]: *Mohe Zhiguan*, fascicle 6, Taishō vol. 46, No. 1911, p. 0056a23–25. The phrases "contending with empty space" and "the genuine raising of the awakening-mind" are the signature formulation of the uncontrived Four Vows.
+[^2]: *Mohe Zhiguan*, fascicle 5, Taishō vol. 46, No. 1911, p. 0056a23–25. The phrases "contending with empty space" and "the genuine raising of the awakening-mind" are the signature formulation of the uncontrived Four Vows.
 
-[^3]: *Mohe Zhiguan*, fascicle 6, Taishō vol. 46, No. 1911, p. 0056b02–06. "Within the nothing-whatsoever, I therefore seek it"; "like planting a tree in empty space, yet making it flower and fruit"; "neither realized nor attained, yet by realizing-nothing it is realized and attained" — the ultimate formulation of the uncontrived.
+[^3]: *Mohe Zhiguan*, fascicle 5, Taishō vol. 46, No. 1911, p. 0056b02–06. "Within the nothing-whatsoever, I therefore seek it"; "like planting a tree in empty space, yet making it flower and fruit"; "neither realized nor attained, yet by realizing-nothing it is realized and attained" — the ultimate formulation of the uncontrived.
 
 [^4]: *Tiantai Sijiao Yi* (Outline of the Tiantai Fourfold Teaching), recorded by the Korean monk Chegwan, Taishō vol. 46, No. 1931, p. 0780c06. At the second of the ten modes of contemplation, "the genuine raising of the awakening-mind," it expressly marks "upon the wondrous object, one raises the uncontrived Four Great Vows," the source of the name "uncontrived Four Vows." Note: this formulation belongs to the Tiantai teaching-manual (Chegwan's record), not to Zhiyi's own words; Zhiyi's own exposition is in the *Mohe Zhiguan* (T1911).
 
@@ -222,7 +222,7 @@ This paper carries forward the prior paper's thesis (*The Active Voice of the Fo
 *Paper:* PRANIDHANA-P10 · The Unfinishable Vow: Vast Number as a Structure, Not a Target · **PRAṆIDHĀNA · Part IV · The Four Great Vows**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* All citations verified against the CBETA edition (Mohe Zhiguan T1911, fascicle 6; Tiantai Sijiao Yi T1931).
+*CBETA collation:* All citations verified against the CBETA edition (Mohe Zhiguan T1911, fascicle 5; Tiantai Sijiao Yi T1931).
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates
 
 *The finger pointing at the moon is not the moon; the worth of the Dharma lies in the Dharma itself, not in the standing of the one who speaks it.*
