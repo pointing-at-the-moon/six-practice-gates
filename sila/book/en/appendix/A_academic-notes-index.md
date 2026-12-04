@@ -120,7 +120,7 @@ Two findings concerning attribution are also recorded here, and the whole book a
 |----|---------|
 | 2.1 Three Stretches of the Great Road Are the Precept | SN 45.8; MN 117, 141; Madhyamāgama MĀ 31, 189 (T0026); DN 31 |
 | 2.2 The Five Precepts: Where Each Line Is Drawn | MN 41, 61; DN 31; AN 5.171–178, 8.39, 10.176; SN 42.13; Dīrghāgama T0001; *Upāsaka Precepts Sūtra* T1488; *Dazhidu lun* T1509; *Yogācārabhūmi-śāstra* T1579 |
-| 2.3 Borrowing a Day and a Night to Learn Leaving Home Once | AN 3.70, 8.41–45; the *Chizhai jing* (Sūtra on Keeping the Fast; Madhyamāgama, T0026 fascicle 55); T0087 / T0088 / T0089; Ekottarāgama T0125, the chapter on the three uposathas; *Dazhidu lun* T1509, fascicle 13; the *Xingshichao* T1804, final division, the procedures for the eight precepts |
+| 2.3 Borrowing a Day and a Night to Learn Leaving Home Once | AN 3.70, 8.41–45; the *Chizhai jing* (Sūtra on Keeping the Fast; Madhyamāgama, T0026 fascicle 55); T0087 / T0088 / T0089; Ekottarāgama T0125, fascicle 16, the High Banner Chapter (高幢品), sūtra 6 (the three fast-day observances); *Dazhidu lun* T1509, fascicle 13; the *Xingshichao* T1804, final division, the procedures for the eight precepts |
 | 2.4 The Fragrance That Travels Against the Wind | AN 3.79–80; the sīla-fragrance sūtra (Saṃyuktāgama T0099, fascicle 38, sūtra 1073); Alternate Saṃyuktāgama T0100, sūtra 12; Dhammapada 54–56 (PTS); *Yogācārabhūmi-śāstra* T1579, fascicle 22 |
 
 ### Part Three · Three Vinaya Lineages

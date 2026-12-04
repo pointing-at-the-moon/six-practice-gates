@@ -12,9 +12,9 @@ Concentration stands sixth. Before it are five factors: mindfulness is awareness
 
 Sixth is not only an order in the list; it is, even more, an order of arising. The *Saṃyukta Āgama*, teaching how the cultivation of mindfulness of in-and-out breathing fulfills the seven awakening-portions in sequence, comes to the passage where the concentration awakening-portion arises—and the causal run between its verbs deserves to be read word by word:
 
-> The mind being gladdened, body and mind grow tranquil … body and mind being tranquil, one gains the ease of body and mind; having gained the ease of body and mind, one gains concentration.
+> Being gladdened, body and mind grow tranquil. Then one sets about cultivating the tranquility awakening-portion; having cultivated it, the tranquility awakening-portion is fulfilled; body and mind being at ease, one gains concentration.
 
-Rapture gives rise to the tranquility of body and mind; tranquility gives rise to the ease of body and mind; "having gained the ease of body and mind, one gains concentration"—ease gives rise to concentration. On this chain, concentration is the second-to-last fruit. It is not a first cause the practitioner grits out of nothing; it grows out of the ease before it, and that ease has itself grown up out of tranquility, out of rapture, out of the investigation and energy further back still—all the way along.
+Rapture gives rise to the tranquility of body and mind; tranquility, cultivated to fullness, leaves body and mind at ease; "body and mind being at ease, one gains concentration"—ease gives rise to concentration. On this chain, concentration is the second-to-last fruit. It is not a first cause the practitioner grits out of nothing; it grows out of the ease before it, and that ease has itself grown up out of tranquility, out of rapture, out of the investigation and energy further back still—all the way along.
 
 ### Need Not Intend: The Sequence Unfolds by Natural Law
 
@@ -36,7 +36,7 @@ Within the seven awakening-factors, concentration has one finer position still. 
 
 When the mind is sunken, one should cultivate the three factors of investigation, energy, and rapture, to rouse it; when the mind is agitated, one should cultivate the three factors of tranquility, concentration, and equanimity, to settle it. Used the wrong way round, the trouble is real: to cultivate the calming three when the mind is low—the text says, "this is untimely"—is like a small fire just catching, which one wishes to make blaze: heap wet fuel onto it, and the fire goes out; to cultivate the rousing three when the mind is agitated is to give the gale another fan. Only mindfulness, the one factor, serves at all times.
 
-Look at which side concentration stands on: the calming side. Its function in the Dharma is to settle an over-active mind. And this says once more why concentration cannot be forced—a restless mind, precisely because it is over-active, only moves the more under doubled effort; the text says outright that to press concentration onto such a mind is "untimely." Concentration cannot be seized out of turn; it must wait for tranquility to soothe the stirring down first, and only then is it born of itself, within the ease.
+Look at which side concentration stands on: the calming side. Its function in the Dharma is to settle an over-active mind. And this says once more why concentration cannot be forced—a restless mind, precisely because it is over-active, only moves the more under doubled effort; the text says outright that when the mind is restless one should not cultivate investigation, energy, and rapture, for these "make it increase"—what is out of season is the added push, not concentration. Concentration cannot be seized out of turn; it must wait for tranquility to soothe the stirring down first, and only then is it born of itself, within the ease.
 
 ### Concentration Is Not a Product of the Will
 

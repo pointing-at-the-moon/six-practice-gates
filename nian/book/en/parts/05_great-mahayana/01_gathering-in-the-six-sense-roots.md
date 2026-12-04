@@ -42,7 +42,7 @@ The last part's "one mind, undistracted" spoke of a certain stretch of time: the
 
 "Pure recollection uninterrupted" asks for more. It asks that this recollection be pure, and the next be pure too — one following another, no stray thoughts wedged between, the line never breaking.
 
-That sounds very hard — must one never raise a single stray thought, forever? In fact, no. Jiaoguang admits it plainly: this "pure recollection" is still, after all, "recollection" — not that ultimate sphere in which not one thought arises. So the true meaning of "uninterrupted" is this: when a stray thought rises, turn back to the pure recollection on the spot; turn back, and the line is rejoined. You are not being forbidden ever to raise a stray thought; you are being asked, every time you wander, to pull back at once. Put the work into each single recollection — guard this one, and this one is accomplished; guard the next, and the line carries on.
+That sounds very hard — must one never raise a single stray thought, forever? In fact, no. Look closely: this "pure recollection" is still, after all, "recollection" — not that ultimate sphere in which not one thought arises. So the true meaning of "uninterrupted" is this: when a stray thought rises, turn back to the pure recollection on the spot; turn back, and the line is rejoined. You are not being forbidden ever to raise a stray thought; you are being asked, every time you wander, to pull back at once. Put the work into each single recollection — guard this one, and this one is accomplished; guard the next, and the line carries on.
 
 ### Mother and Child
 
