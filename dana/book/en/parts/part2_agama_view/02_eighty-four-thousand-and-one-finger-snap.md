@@ -1,6 +1,6 @@
 ## 2.2 Eighty-Four Thousand, and One Finger-Snap
 
-Again it is Jeta's Grove, Anāthapiṇḍika's Park, outside Sāvatthī. The great patron who had paved that park with gold to buy it and offer it to the Buddha—Anāthapiṇḍika himself—came before the Buddha, bowed at his feet, and sat to one side. The Buddha asked him a very homely question: does your household give? Anāthapiṇḍika answered plainly—"There is giving in my household, venerable sir, but only coarse, husked food, nothing fine." A man who could pave ground with gold, speaking of his household's everyday giving as plainly as that.
+Again it is Jeta's Grove, Anāthapiṇḍika's Park, outside Sāvatthī. The great patron who had paved that park with gold to buy it and offer it to the Buddha—Anāthapiṇḍika himself—came before the Buddha, bowed at his feet, and sat to one side. The Buddha asked him a very homely question: does your household give? Anāthapiṇḍika answered plainly—"My household gives constantly, venerable sir, but the food and drink are coarse and poor." A man who could pave ground with gold, speaking of his household's everyday giving as plainly as that.
 
 The Buddha neither faulted him nor praised him. He turned the talk to a past life—to a brahmin named Velāma, who performed a great giving. How great?
 
