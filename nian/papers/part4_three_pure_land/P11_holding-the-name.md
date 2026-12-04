@@ -357,7 +357,7 @@ From T0366's "holding the name, one mind, undistracted" to T0945's "gathering in
 
 [^12]: X0424, Fascicle 3; phenomenal-one-mindedness X22.0659a02–12; principial-one-mindedness X22.0659a13–b07 (translation mine).
 
-[^13]: X0424, Fascicle 1, "Sideways Penetrating the Contemplation Sūtra," X22.0610c15–17 (translation mine).
+[^13]: X0424, Fascicle 1, "Sideways Penetrating the Contemplation Sūtra," X22.0614c07–08 (translation mine).
 
 [^14]: X0424, Fascicle 1, "Opening the Chapters and Explaining the Text," Zhuhong states explicitly that the ten gates "condensed form five, unfolded form ten," corresponding to Tiantai's five-fold profound meaning; "Teaching-Class Subsumption" classifies T0366 as "the sudden teaching partly subsumed by the perfect teaching."
 
