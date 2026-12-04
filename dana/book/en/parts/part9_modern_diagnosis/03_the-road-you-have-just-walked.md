@@ -58,7 +58,7 @@ The word in the original is *dāna*: giving. Giving is the "first condition" for
 
 At the end of this book, in truth, nothing more from me is needed. The patriarchs of the generations, the sūtras and the śāstras themselves, are extending the invitation to you. Answer any one of them, and that is your first step.
 
-Samantabhadra invites you with a vow that has no end: "Should the realm of space be exhausted, the realm of beings be exhausted, the karma of beings be exhausted, the afflictions of beings be exhausted—only then would my vow be exhausted." But space is without end and beings are without end, and so this giving, thought after thought continuing, is never exhausted. You, too, can place every gift you give into this endless river.
+Samantabhadra invites you with a vow that has no end: "Should the realm of space be exhausted, the realm of beings be exhausted, the karma of beings be exhausted, the afflictions of beings be exhausted—only then would my offering be exhausted." But space is without end and beings are without end, and so this giving, thought after thought continuing, is never exhausted. You, too, can place every gift you give into this endless river.
 
 The layman Vimalakīrti once took a grand and lavish assembly of giving and, with one light turn, turned it into a dharma-offering—telling us that the homeliest giving, the moment the heart loosens and accords with the Dharma, opens straight onto the highest offering. You, today, in any bustling scene of good works, can learn that one turn from him.
 
