@@ -135,9 +135,9 @@ The *Saṅghabheda-kkhandhaka* (*Cullavagga* VII) records Devadatta's demand and
 
 Devadatta motivates the demand by appeal to the very vocabulary the Buddha himself uses to commend modest desire, contentment, paring-down, and the ascetic mode (*dhutaṅga*). The Buddha refuses:
 
-> *na kho ahaṁ devadatta evaṁ vadāmi. yo icchati āraññiko hotu, yo icchati gāmante viharatu...*
+> *Alaṁ, devadatta. Yo icchati, āraññiko hotu; yo icchati, gāmante viharatu...*
 >
-> "I do not so speak, Devadatta. Let him who wishes be a forest-dweller; let him who wishes dwell in the village outskirts..."[^11]
+> "Enough, Devadatta. Let him who wishes be a forest-dweller; let him who wishes dwell in the village outskirts..."[^11]
 
 The refusal makes visible the real axis of the conflict. *The Buddha operates a permission-architecture*: forest-dwelling is a permissible path, but it is not a required path. *Devadatta argues a prescription-architecture*: if forest-dwelling is a virtue, it must be required. The Buddha's refusal is not a refusal of forest-dwelling; it is a refusal of *the universalisation of any single mode of practice* into a community-wide requirement. That refusal is constitutive of the *saṅgha*'s middle-way pluralism. To accede to Devadatta's demand would be to convert what the *Vinaya* preserves as permission into what it has consistently *not* preserved as prescription. The conflict cannot be resolved by *ñatti-dutiya-kamma*; the foundational posture is the point at issue.
 
@@ -297,7 +297,7 @@ A final note. Yijing's seventh-century recommendation — to verify by the *Vina
 
 [^10]: *Cullavagga* VII, *Saṅghabheda-kkhandhaka* (破僧揵度), *Vinaya* II 180–203; SuttaCentral pli-tv-kd17. The Devadatta five-point demand is at pli-tv-kd17 3.14.9.
 
-[^11]: *Cullavagga* VII 3.15.11. *Na kho ahaṁ devadatta evaṁ vadāmi. yo icchati āraññiko hotu, yo icchati gāmante viharatu* — "I do not so speak, Devadatta. Let him who wishes be a forest-dweller, let him who wishes dwell in the village outskirts" — manifests the constitutive difference between the Buddha's permission-architecture and Devadatta's prescription-architecture.
+[^11]: *Cullavagga* VII 3.15.10–11. *Alaṁ, devadatta. Yo icchati, āraññiko hotu; yo icchati, gāmante viharatu* — "Enough, Devadatta. Let him who wishes be a forest-dweller, let him who wishes dwell in the village outskirts" — manifests the constitutive difference between the Buddha's permission-architecture and Devadatta's prescription-architecture.
 
 [^12]: *Mūlasarvāstivāda Saṅghabhedavastu* (《根本說一切有部毘奈耶破僧事》), fascicle 10, in *Taishō* vol. 24, T1450, p. 0149b19. The passage "moreover, the *śramaṇa* Gautama dwells in *araṇya*-places; from now on we shall dwell within village-houses. For what reason? Because [the other way] casts aside what the donors have given" (又沙門喬答摩住阿蘭若處，我等從今住村舍內。何緣由此？棄捐施主所施物故) presents the anti-eremitic narrative-framing posture. Two qualifications attach to citation of this passage. First, the anti-eremitic narrative-framing posture is *limited to this fascicle*; the wider Mūlasarvāstivāda cluster — including T1442, T1459, and T1451 — does not share this redactional posture, which extends the double-register finding of P10 on the same cluster. Second, the inversion sits at the *narrative-framing-posture layer*, not at the *item-content layer*: the five items themselves do not significantly differ from those of the other enumerating recensions. The inversion is in *how those items are narratively framed*, not in the items themselves.
 
