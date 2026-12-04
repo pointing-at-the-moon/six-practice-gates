@@ -70,7 +70,7 @@ The Buddha-Dharma before them, when it spoke of practice, quietly presupposed a 
 
 Tanluan and Daochuo replaced this "person being saved" entirely. They said: this ship was prepared for the ordinary being (*fánfū*).
 
-What is an ordinary being? Not the one standing on the lowest rung of the ladder of practice — the one who cannot climb onto the ladder at all; precisely that lame, feeble fellow who, strain as he may, cannot mount the donkey. The busy, the dull, the heavy with karmic burden, those who turn around only on their deathbed — the vast majority of this world, plain ordinary people who, by self-power, will never practice their way to anything.
+What is an ordinary being? Not the one standing on the lowest rung of the ladder of practice — the one who cannot climb onto the ladder at all; precisely that feeble fellow who, strain as he may, cannot mount the donkey. The busy, the dull, the heavy with karmic burden, those who turn around only on their deathbed — the vast majority of this world, plain ordinary people who, by self-power, will never practice their way to anything.
 
 The phrase "other-power" was prepared exactly for such a person. If the one being saved were a person of capacity, salvation would be nothing more than "gathering a little more provision." But if the one being saved is an ordinary being whose self-power cannot reach, then salvation must include a strength he cannot generate from himself — and that strength is the power of the Buddha's original vow.
 
