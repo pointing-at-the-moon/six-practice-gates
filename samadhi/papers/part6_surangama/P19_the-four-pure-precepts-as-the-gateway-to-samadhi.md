@@ -164,7 +164,7 @@ To gather the mind is the precept; and that is where concentration begins.
 
 [^8]: *Śūraṅgama-sūtra* (大佛頂首楞嚴經), fasc. 6: 「若不斷婬修禪定者，如蒸沙石欲其成飯，經百千劫秖名熱沙。何以故？此非飯本，石沙成故」, Taishō vol. 19, no. T0945.
 
-[^9]: *Madhyama-āgama* (中阿含經), fasc. 10, the *Kimatthiya* discourse (何義經): 「持戒者令何義……因持戒便得不悔……因樂便得定」, trans. Gautama Saṃghadeva (瞿曇僧伽提婆), Taishō vol. 1, no. T0026. Treated in full in the precept-volume; given here only as a point of comparison.
+[^9]: *Madhyama-āgama* (中阿含經), fasc. 10, the *Kimatthiya* discourse (何義經): 「持戒為何義……因持戒便得不悔……因樂便得定」, trans. Gautama Saṃghadeva (瞿曇僧伽提婆), Taishō vol. 1, no. T0026. Treated in full in the precept-volume; given here only as a point of comparison.
 
 [^10]: *Aṅguttara Nikāya* 11.1, *Kimatthiya-sutta* (the Pāli parallel of the *Madhyama-āgama* discourse), PTS edition. From purity in the precepts arise, in sequence, non-remorse, gladness, rapture, tranquillity, and ease, and at last concentration; the chain of the eleven links is treated in detail in the precept-volume and not unfolded again here.
 

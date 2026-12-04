@@ -242,7 +242,7 @@ Cut until there is no sword to grasp; where dharma-attachment is severed, the ma
 |------|------|-----------|---------|---------|
 | Saṃyukta-Āgama | Saṃyukta-Āgama (雜阿含經) | T02, no. T0099 | trans. Guṇabhadra | The three fetters (doctrinal ground of clinging to rules-and-observances) · §V |
 | Mañjuśrī Prajñāpāramitā (Mandra) | Mañjuśrī-paripṛcchā Mahāprajñāpāramitā-sūtra (文殊師利所說摩訶般若波羅蜜經) | T08, no. T0232 | trans. Mandra(sena) | Grasping the realization of awakening = conceit of false attainment; samādhi unobtainable · §III, §IV |
-| Mañjuśrī Prajñāpāramitā (Saṃghabhara) | Mañjuśrī Prajñāpāramitā-sūtra (文殊師利所說般若波羅蜜經) | T08, no. T0233 | trans. Saṃghabhara | "Gaining what is not gained"; the refusal to "enter the concentration" (sharpening recensions) · §III, §IV |
+| Mañjuśrī Prajñāpāramitā (Saṃghabhara) | Mañjuśrī Prajñāpāramitā-sūtra (文殊師利所說般若波羅蜜經) | T08, no. T0233 | trans. Saṃghabhara | "Claiming attainment where there is none" (無得謂得); the refusal to "enter the concentration" (sharpening recensions) · §III, §IV |
 | Māyopama-samādhi-sūtra | Māyopama-samādhi-sūtra (如幻三昧經) | T12, no. T0342 | trans. Dharmarakṣa | Mañjuśrī takes up the sword; kill skillfully; the blade is itself empty (keystone) · §VI |
 | Sarvadharma-apravṛtti-nirdeśa | Sarvadharma-apravṛtti-nirdeśa (諸法無行經) | T15, no. T0650 | trans. Kumārajīva | Attachment to the Buddha-dharma is far from it; "I have gained the arhat path" → the great hell; the monk Shèngyì · §I, §III, §V |
 | Mahāprajñāpāramitā-śāstra | Mahāprajñāpāramitā-śāstra (大智度論) | T25, no. T1509 | attrib. Nāgārjuna / trans. Kumārajīva | Dharma-attachment; the two-stage blade; sword of wisdom and shield of concentration; clinging within the markless; the raft simile · §II, §IV, §VI |

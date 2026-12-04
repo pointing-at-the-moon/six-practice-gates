@@ -76,7 +76,7 @@ Now to this section's real question: why are these five (seven factors) bound in
 
 The key is in the word "hindrance" (蓋, *nīvaraṇa*) itself. The *Mahāvibhāṣā*, fascicle 38, gives a spare gloss:
 
-> "The sense of covering is the sense of hindrance; the sense of binding is the sense of fetter … all the defilements can cover and obstruct the noble path and the roots of good that prepare for it, and therefore all are called hindrances."[^3]
+> "The sense of covering is the sense of hindrance … the sense of binding is the sense of fetter … all the defilements can cover and obstruct the noble path and the roots of good that prepare for it, and therefore all are called hindrances."[^3]
 
 This sentence does something very precise. It tells us that one and the same batch of defilements can be cut differently and renamed according to the facet from which it is seen. Cut along the facet of *binding*, it is called a "fetter"; along the facet of *latency*, a "latent tendency" (隨眠, *anuśaya*); and along the facet of *covering-and-obstructing* — covering what, obstructing what — it is called a "hindrance." The *Saṅgītiparyāya*, fascicle 12, spreads this "covering" sense of "hindrance" into an eight-word gloss: a hindrance is what "obstructs, screens, presses down, conceals, covers, veils, entangles, and wraps" the mind.[^4] Eight words circling one meaning: it covers the mind over, so that the mind cannot be clear and bright, cannot be put to work.
 
@@ -214,7 +214,7 @@ What remains is left to the next part. If concentration is "the stilling of the 
 
 [^2]: *Abhidharmakośa-bhāṣya*, fascicle 4, "remorse is what regret rests upon," Taishō vol. 29, No. T1558. "Remorse" (惡作, *kukkucca*) means regret, not "doing evil."
 
-[^3]: *Abhidharma-mahāvibhāṣā-śāstra* (《阿毘達磨大毘婆沙論》), fascicle 38, "the sense of covering is the sense of hindrance; the sense of binding is the sense of fetter … all the defilements can cover and obstruct the noble path and the roots of good that prepare for it, and therefore all are called hindrances," composed by the five hundred great arhats, translated by Xuanzang (Tang), Taishō vol. 27, No. T1545.
+[^3]: *Abhidharma-mahāvibhāṣā-śāstra* (《阿毘達磨大毘婆沙論》), fascicle 38, "the sense of covering is the sense of hindrance … the sense of binding is the sense of fetter … all the defilements can cover and obstruct the noble path and the roots of good that prepare for it, and therefore all are called hindrances," composed by the five hundred great arhats, translated by Xuanzang (Tang), Taishō vol. 27, No. T1545.
 
 [^4]: *Abhidharma-saṅgītiparyāya-pādaśāstra* (《阿毘達磨集異門足論》), fascicle 12, the eight senses of "hindrance" — it "obstructs, screens, presses down, conceals, covers, veils, entangles, and wraps" the mind — spoken by Śāriputra, translated by Xuanzang (Tang), Taishō vol. 26, No. T1536.
 
