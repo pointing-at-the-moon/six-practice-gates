@@ -198,7 +198,7 @@ What this paper cuts away is the **coarse** clinging to concentration — cravin
 
 [^11]: Larger *Prajñāpāramitā* (摩訶般若波羅蜜經), the chapter "The Three Wholesome" (三善品), fasc. 22, trans. Kumārajīva, Taishō vol. 8, no. T0223. "He knows the dhyānas and concentrations to be empty of own-mark, unborn, without a fixed mark of concentration, with nothing that turns" — the anchor-line for own-mark emptiness and the absence of any fixed mark of concentration.
 
-[^12]: Larger *Prajñāpāramitā* (摩訶般若波羅蜜經), fasc. 6, trans. Kumārajīva, Taishō vol. 8, no. T0223. "Dwelling in this samādhi, one does not see any resting-place of the samādhis: this is the samādhi of not delighting in any dwelling-place. … Dwelling in this samādhi, one does not see any mark of the samādhis: this is the mark-breaking samādhi" — two of the hundred-and-eight samādhis, the positive name for the non-abiding samādhi.
+[^12]: Larger *Prajñāpāramitā* (摩訶般若波羅蜜經), fasc. 5, trans. Kumārajīva, Taishō vol. 8, no. T0223. "Dwelling in this samādhi, one does not see any resting-place of the samādhis: this is the samādhi of not delighting in any dwelling-place. … Dwelling in this samādhi, one does not see any mark of the samādhis: this is the mark-breaking samādhi" — two of the hundred-and-eight samādhis, the positive name for the non-abiding samādhi.
 
 [^13]: Sharf, Robert H. "Buddhist Modernism and the Rhetoric of Meditative Experience." *Numen* 42 (1995). On the historical-rhetorical construction by which modern Buddhism stakes its authority on private "meditative experience." Engaged here as an interlocutor; paraphrase only. The critique is external (historical-rhetorical), where this paper's is internal (soteriological).
 
