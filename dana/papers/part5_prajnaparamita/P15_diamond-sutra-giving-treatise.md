@@ -271,7 +271,7 @@ The difference between "finite" and "immeasurable" is not the quantity of merit,
 
 Thus "non-abiding giving gains great merit" is not a utilitarian slogan urging giving -- it is a rigorous philosophical proposition: when the giver does not grasp any mark, merit shifts from limited worldly causality to unlimited liberation causality.
 
-Another subtlety of this argument lies in the character "性" (nature) of "is-not, in its nature, merit." Among the six Chinese translations, only Kumārajīva's T0235 renders it as "是福德**性**即非" (is merit **nature** is-not), while the other five translations render it as "福德**聚**" (merit **collection**).
+Another subtlety of this argument lies in the character "性" (nature) of "is-not, in its nature, merit." Among the six Chinese translations, only Kumārajīva's T0235 renders it as "是福德即非福德**性**" (this merit is not merit-**nature**), while the other translations read "福德**聚**" or "福聚" (merit **collection**), without the word "nature" (the Bodhiruci and Paramārtha versions read "即非福德聚").
 
 - "Merit nature" → svabhāva / dharmatā (inherent nature / dharma-nature): negates merit's ontological status
 - "Merit collection" → skandha (heap/aggregate): negates merit's quantification structure

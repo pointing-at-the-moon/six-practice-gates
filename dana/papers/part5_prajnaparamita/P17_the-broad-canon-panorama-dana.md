@@ -166,7 +166,7 @@ CBETA T05n0220a fascicle 48's original text says "不見施者、受者、施物
 
 T1509 fascicle 12's original text says "三事不可得" (the three things — wealth, giver, receiver — are unattainable).[^9]
 
-"三輪體空" as a fixed term was later established in Tiantai Zhiyi's (*天台智顗*) *Mohe Zhiguan* (《摩訶止觀》) and subsequent tradition. When discussing the broad canon, one should use the original wording (原文措辭), noting in parentheses "later called 三輪體空." This is not merely philological precision — the original wording itself carries doctrinal information: "三輪清淨" emphasizes purification rather than nullification; "三事不可得" emphasizes unattainability rather than non-existence.
+"三輪體空" as a fixed term was established only in later commentarial literature. When discussing the broad canon, one should use the original wording (原文措辭), noting in parentheses "later called 三輪體空." This is not merely philological precision — the original wording itself carries doctrinal information: "三輪清淨" emphasizes purification rather than nullification; "三事不可得" emphasizes unattainability rather than non-existence.
 
 ---
 
@@ -348,7 +348,7 @@ This cycle's completion is not an endpoint but a new beginning. The core questio
 
 [^7]: Cf. Lamotte, Étienne. *Le traité de la grande vertu de sagesse parfaite* (MMB, vol. II). Paris: Éditions du CYC, 1944. The dichotomy framework of merit group vs. wisdom group.
 
-[^8]: *Mahāprajñāpāramitā Sūtra*, fascicle 48, Xuanzang trans., *大正藏* vol. 5, No. 0220; CBETA T05n0220a. "三輪清淨" not "三輪體空" — the latter term was fixed by Tiantai Zhiyi's *Mohe Zhiguan* (摩訶止觀).
+[^8]: *Mahāprajñāpāramitā Sūtra*, fascicle 48, Xuanzang trans., *大正藏* vol. 5, No. 0220; CBETA T05n0220a. "三輪清淨" not "三輪體空" — the latter term was fixed only in later commentarial literature (Zhiyi's *Mohe Zhiguan* 摩訶止觀, fasc. 7, citing the *Larger Prajñāpāramitā*, still reads "giver, recipient, and gift are unobtainable"; the word 三輪 does not occur in that work).
 
 [^9]: *Mahāprajñāpāramitā-śāstra*, fascicle 12, Nāgārjuna, Kumārajīva trans., *大正藏* vol. 25, No. T1509. Original: "財、施、受者，三事不可得。"
 

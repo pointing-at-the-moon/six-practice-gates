@@ -77,7 +77,7 @@ To understand how dāna is inverted within samādhi, one must first analyze the 
 
 The Buddha clearly distinguished "master" from "guest":
 
-> "Ananda! Know that reliance on divine power alone makes one merely a guest; destruction and confusion arise from the five-aggregate owner within your mind. When the master is lost, the guest finds opportunity. Dwelling in dhyāna, awakening without delusion — then māra-events cannot touch you. When aggregates dissolve into illumination, those myriad deviant beings all receive [only] subtle ghost-breath."[^4]
+> "They rely merely on spiritual power and are but guests; destruction and confusion arise from the five-aggregate owner within your mind. When the master is lost, the guest finds opportunity. Dwelling in dhyāna, awakening without delusion — then māra-events cannot touch you. When aggregates dissolve into illumination, those myriad deviant beings all receive [only] subtle ghost-breath."[^4]
 
 This reveals a critical point: māra-events are not orchestrated by external spirits but arise because the practitioner's own "five-aggregate owner" falls into delusion. In dāna's context, this means the recipient's greed, name-craving, or attachment to offerings is precisely what gives external māra the "opening" to exploit.
 
@@ -121,7 +121,7 @@ Openly breaking precepts and consuming wine, meat, and sexual impurity before "f
 
 The feeling-aggregate's tenth "desire-māra" is the first stage of "gathering followers:"
 
-> "If taken as attainment, a desire-māra enters the heart, constantly teaching desire as the path of bodhi, transforming white-robed laypersons to practice desire equally, saying those who practice sexual acts hold the dharma-substitute. Through spirit-power, gathering in the end-times the ignorant, the number reaching hundreds, and so to thousands, or five-, six-hundreds, filling ten-thousands."[^12]
+> "If taken as attainment, a desire-māra enters the heart, constantly teaching desire as the path of bodhi, transforming white-robed laypersons to practice desire equally, saying those who practice sexual acts are called holders of the Dharma-heir. Through the power of spirits and ghosts, in the end-times it gathers in the ignorant, their number reaching a hundred, and so on to one or two hundred, or five or six hundred, up to fully ten million."[^12]
 
 From hundreds to ten-thousands of followers gathered not through dharma-teaching but through "spirit-power." Dāna's social dimension (followers / lineages) is hijacked by the desire-māra. This together with the thinking-aggregate's "spirit-essence possessing persons to sit and teach" constructs the end-time saṅgha's collapse-typology.
 
@@ -149,7 +149,7 @@ Ouyi further identified the psychological mechanism: "a separate dharma-love ari
 
 > "Claiming to be buddha, wearing white-robes, receiving bhikṣu-bows, slandering dhyāna-precepts, scolding disciples, exposing private matters, avoiding no slander. ... Praising sexual practice, not condemning, taking as dharma-transmission."[^18]
 
-A layperson (white-robed) claiming to be buddha, inversely receiving the prostration-offerings due to monastics. The original dāna hierarchy (monastics as fields of merit) is completely inverted. Zhijian directly judged this "destroying the teaching" (壞教).[^19] Ouyi noted that this directly targets the peak of the "self-claiming-sagely / receiving-offerings / gathering-followers" three-symptom complex.[^20]
+A layperson (white-robed) claiming to be buddha, inversely receiving the prostration-offerings due to monastics. The original dāna hierarchy (monastics as fields of merit) is completely inverted. Zhijian directly judged this "destroying the teaching" (壞教).[^19] The sūtra passage itself combines three marks — claiming to be a buddha, receiving the bows of bhikṣus, and reviling his followers; the present paper reads this as the peak of a three-symptom complex of self-proclaimed sagehood, receiving offerings, and having a following (Ouyi's *Wenju* here only glosses the sūtra text interlinearly and carries no such comment).[^20]
 
 **Summing Thinking's Ten Māras: The Cross-Generational Chain of-Giving.** The sūtra closes the thinking-māras with exceptionally severe language:
 
@@ -165,7 +165,7 @@ The forming-aggregate's ten māras are mostly inverted non-Buddhist views, with 
 
 The consciousness-aggregate's eighth is the dāna mirror-reversal:
 
-> "Observing life-intersubstitution, yet leaving worldly-labor fearing its exhaustion; thus sitting in a lotus-palace, extensively transforming seven-treasures, increasing precious-concubines, indulging those whose minds generate; such persons fall into true-non-true attachment, and become their companions."[^23]
+> "Observing life-intersubstitution, yet leaving worldly-labor fearing its exhaustion; thus sitting in a lotus-palace, extensively transforming seven-treasures, increasing precious-concubines, giving free rein to his mind. One who forms a settled conviction in this falls into the attachment of taking the non-true as true, and the Ṭakkiṅkaras become his companions."[^23]
 
 At the deepest consciousness layer, the practitioner-embraces material enjoyment: "extensively transforming seven-treasures" = reverse-manifestation of dāna-objects; "increasing precious-concubines" = sexualizing assets. Originally dāna was to "abandon" self-grasping; here enjoyment is seen as "fulfillment." Hanshan's note on this passage reveals the most subtle dāna self-deception structure:[^24]
 
@@ -317,7 +317,7 @@ The thinking-māra-V "becoming-servant-offering-four-necessities" is the classic
 
 Hanshan's addition points deeper: "craving, inviting-māra-into-heart" and "possession has always a cause" -- māra-possession is never accidental; the practitioner's samādhi-thought provides the invitation. In dāna's context: the subtle craving for offerings (even in the name of "propagating dharma") is itself the cause inviting-giving.[^47]
 
-The thinking-māra-VIII "white-robe-receiving-monastic-bow" is the of dāna-institutional-inversion: a layperson claiming to be buddha,-receiving monastics' prostration-offerings. Ouyi listed this as the peak of the eight-symptom-complex of "self-claiming-sagely / receiving-offerings / gathering-followers," directly striking the three-symptom complex's zenith.[^48] Zhijian directly judged "destroying the teaching."[^49]
+The thinking-māra-VIII "white-robe-receiving-monastic-bow" is the of dāna-institutional-inversion: a layperson claiming to be buddha,-receiving monastics' prostration-offerings. The sūtra here sets "claiming to be a buddha" and "receiving the bows of bhikṣus" side by side; the present paper reads this as the zenith of the three-symptom complex of self-proclaimed sagehood, receiving offerings, and having a following.[^48] Zhijian directly judged "destroying the teaching."[^49]
 
 ### 4.3 Layer III: Consciousness-Aggregate -- Mirror-Reversal of Giving-Receiving Purpose
 
@@ -395,7 +395,7 @@ Transforming māra-realm into buddha-realm -- is this not the essence of dharma-
 
 At the paper's close, we turn to a profound design in the sūtra-text's architecture. Immediately after the fifty māras' teaching concludes, the Buddhaed a passage of extreme contrast regarding dāna's merit:
 
-> "This is what former buddhas of the past illumination in śamatha, vipaśyanā, analyzed the subtle māra-events. When māra-realms manifest, if you can recognize them, mind-filth is washed away, not falling into heretical-views. ... [continuing] Ananda! If one person fills all ten-directional with seven treasures and offers them to the dust-countless buddhas, serving and with mind not wasted. ... What is the merit? Even counting has no boundary! ... If one person in the end-times can open this dharma-door to in a single thought, this person's karmic-obstacles dissolve at once ... their merit surpasses that of the giver, a hundred-fold, thousand-fold,-fold, such that calculation and cannot reach."[^59]
+> "This is what former buddhas of the past illumination in śamatha, vipaśyanā, analyzed the subtle māra-events. When māra-realms manifest, if you can recognize them, mind-filth is washed away, not falling into heretical-views. ... [continuing] Ananda! If one person fills all ten-directional with seven treasures and offers them to the dust-countless buddhas, serving and with mind not wasted. ... What is the merit? Even counting has no boundary! ... If one person in the end-times can, in a single thought, open and show this dharma-door to the unlearned, this person's karmic-obstacles dissolve at once ... their merit surpasses that of the giver, a hundred-fold, a thousand-fold, ten-million-koṭi-fold, such that calculation and simile cannot reach."[^59]
 
 This design reveals Part VI's final core thesis: dāna's highest form lies not in matter (wealth-giving) but in dharma (dharma-giving). And the most valuable "dharma-giving" is precisely transmitting this "fifty māras' dāna-inversion typology" to end-time practitioners, preventing māra-hijacking.
 

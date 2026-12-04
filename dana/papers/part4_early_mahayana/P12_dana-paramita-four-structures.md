@@ -102,9 +102,9 @@ Fascicle 11, chapter 19 （檀相義） establishes a taxonomy of giving:
 
 > "Q: What is called dāna? A: Dāna means giving. It is the wholesome thought associated with the mind." (translation mine)
 
-T1509 first defines dāna as a psychological event (wholesome thought associated with the mind), not merely an external act. It then describes the worldly conditions of dāna with "five matters converging": "having faith, having a field of merit, having wealth — when these three converge, the thought of letting-arise, and stinginess is destroyed."[^12]
+T1509 first defines dāna as a psychological event (wholesome thought associated with the mind), not merely an external act. It then describes the worldly conditions of dāna with "three matters converging": "having faith, having a field of merit, having wealth — when these three matters converge, the dharma of relinquishing arises in the mind and can destroy stinginess."[^12]
 
-A crucial question arises: if dāna requires "five matters converging" (giver, receiver, gift, field, timing), how can T1509 simultaneously assert "the three matters are unobtainable"?
+A crucial question arises: if dāna requires "three matters converging" (faith, a field of merit, wealth), how can T1509 simultaneously assert "the three matters are unobtainable"?
 
 T1509's response is the core argument of fascicle 12 — first acknowledging the three matters as **conventionally existent** (prajñapti-sat, 假名有), then deconstructing their **inherently existent** (dharma-sat, 法有) status through dependent-origins analysis. This is standard Mādhyamaka methodology, but its **systematic application to dāna theory**, T1509 is the first.
 
@@ -174,7 +174,7 @@ The dāna-pāramitā treatise of T1509 fascicle 11 consists of four consecutive 
 
 **Chapter 18 is the warrant** — answering "why practice dāna-pāramitā?" through an exhaustive catalog of its merits. T1509's strategy begins with worldly merit (treasury, breaking suffering, security), gradually shifts to transcendent merit (initial-condition-for-nirvāṇa, root of good dharmas), and culminates in "what sages and great beings practice." This is a **continuous spectrum from the ordinary to the saintly** — giving is not a "noble act" opposed to the worldly but a channel **connecting the two**.
 
-**Chapter 19 is the taxonomy** — the transition from "five matters converging" to "three matters unobtainable" establishes the **transition method** from worldly giving to pāramitā. This is not jumping from one world to another but re-viewing the same giving event — from the perspective of apprehension, it is five matters converging; from the perspective of emptiness, it is three matters unobtainable.
+**Chapter 19 is the taxonomy** — the transition from "three matters converging" to "three matters unobtainable" establishes the **transition method** from worldly giving to pāramitā. This is not jumping from one world to another but re-viewing the same giving event — from the perspective of apprehension, it is three matters converging; from the perspective of emptiness, it is three matters unobtainable.
 
 **Chapter 20 is the positioning** — dharma-giving surpasses thing-giving, establishing the bodhisattva-character of giving. This is the final positioning: giving is not an independent virtue but inextricably bound to dharma-giving as a bodhisattva practice.
 

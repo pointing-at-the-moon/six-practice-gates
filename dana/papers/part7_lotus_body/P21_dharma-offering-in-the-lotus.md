@@ -119,7 +119,7 @@ The Dharma-Teacher Chapter's operational triad — "enter the Tathāgata's room,
 
 Each item of the triad has a precise correspondence: room = great compassion, robe = forbearing gentleness, seat = emptiness of all dharmas. This is a set of entry-conditioning: before teaching, the dharma-teacher must first possess these three internal conditions.
 
-Critically, this triadic structure is **Kumārajīva's distinctive expansion**. Dharmarakṣa's *Zhengfa Hua Jing* at the same passage has only a dyad of "robe/seat" — no "great compassion as room" item:
+Critically, this triadic structure is found in Kumārajīva's version (and carried over in the *Tianpin* revision) but **not in Dharmarakṣa's**. Dharmarakṣa's *Zhengfa Hua Jing* at the same passage has only a dyad of "robe/seat" — no item for the Tathāgata's room (Kumārajīva: "the Tathāgata's room is the mind of great compassion toward all beings"):
 
 > "Wear the Tathāgata's robe, sit on the World-Honored One's lion-seat, and only then expound this sūtra to the four assemblies. What is 'wearing the Tathāgata's robe'? It is human forbearance, gentleness, peace, and elegance. What is 'the World-Honored One's lion-seat'? It is the understanding that all dharmas are utterly empty and still."[^20]
 
@@ -155,7 +155,7 @@ Self-modeling (self-practice of the five methods) and transforming-others (teach
 
 Zhiyi's interpretation of the Dharma-Teacher Chapter centers on the unification of five methods and ten offerings. He never lists a three-way comparison framework of "dharma-offering vs. material-offering vs. dharma-giving" in his commentary on this chapter — that comparison framework derives from later *Samantabhadra* chapter systems. Tiantai takes another path: it interprets the entire five-methods network as one body of "expounding the sūtra."[^27]
 
-Within Zhiyi's fivefold profound-meaning framework, "dharma-offering" does not appear as an independent level but as a **sub-issue** within the "Third: Function" section. Citing Sengzhao: "From the Buddha-land chapter to the dharma-offering chapter, all indicate the inconceivable."[^28] — from the *Vimalakīrti* "Buddha-land" chapter to the Lotus's "dharma-offering" chapter, all are inconceivable realms. Zhiyi transplanting this structure as a Lotus model: from opening to dharma-offering, "all is wondrous." Dharma-offering falls within "function" — it is the Lotus's reach toward the world (the **dynamic** aspect of expounding), not the Lotus's core. The Lotus's core is *dharmatā* (實相); dharma-offering is the power flowing from it.[^29]
+Within Zhiyi's fivefold profound-meaning framework, "dharma-offering" does not appear as an independent level (the five being name, substance, purport, function, and classification of teachings); the *Xuanyi* mentions it in fascicle 7, in the chapter explaining the name, where the coarse is opened to reveal the wondrous. There Zhiyi cites Sengzhao: "From the Buddha-land chapter to the dharma-offering chapter, all indicate the inconceivable."[^28] — from the *Vimalakīrti*'s "Buddha-land" chapter to its "dharma-offering" chapter, all are inconceivable realms — and adds, "so too here: once the coarse has been opened, beginning and end are all wondrous," transplanting the structure as a Lotus model. The present paper borrows the distinction between substance and function among the five chapters to place dharma-offering — it is the Lotus's reach toward the world (the **dynamic** aspect of expounding), not the Lotus's core. The Lotus's core is *dharmatā* (實相); dharma-offering is the power flowing from it.[^29]
 
 Zhiyi's exegesis on "the sūtra scroll as dharma-body relic" is one of the strongest Han-Chinese doctrinal proofs in this paper. He cites the *Mahāprajñāpāramitā-śāstra*'s "bone fragments are the generated-body relic; sūtra scrolls are the dharma-body relic" and further **explicates**: "Both generated body and dharma body have whole and fragment forms, both interpretable."[^30] Dharma-offering is precisely where the dharma-body relic is rested — the act of holding the sūtra *itself* completes the supreme offering.
 
@@ -319,7 +319,7 @@ The Dharma-Teacher Chapter, the Ever-Disparaging Chapter, and the Bhaiṣajyarā
 
 [^28]: Zhiyi *Miaofa Lianhua Jing Xuan yi* (妙法蓮華經玄義) citing Sengzhao's *Zhu Weimo Jing* (注維摩) vol. 10, "From the Buddha-land chapter to the dharma-offering chapter, all indicate the inconceivable," *Taishō* vol. 33, No. T1716.
 
-[^29]: "Dharma-offering" falls within the "Third: Function" section of the fivefold profound meaning. In this architecture it names the Lotus's activity toward the world, not the core designated as true aspect (實相).
+[^29]: Sengzhao's line is cited in the chapter explaining the name (fasc. 7, T33n1716, 0763c29–0764a01), not in the fourth chapter on function (fasc. 9, from 0796c02). Placing dharma-offering under "function" is this paper's own placement, borrowing the substance–function distinction among the five chapters: it names the Lotus's activity toward the world, not the core designated as true aspect (實相).
 
 [^30]: Zhiyi *Wenju* vol. 8下部, "Both generated body and dharma body have whole and fragment forms, both interpretable," *Taishō* vol. 34, No. T1718.
 
@@ -380,7 +380,7 @@ The Dharma-Teacher Chapter, the Ever-Disparaging Chapter, and the Bhaiṣajyarā
 ### II. Commentaries
 
 - Zhiyi (智顗), *Miaofa Lianhua Jing Wenju* (妙法蓮華經文句) vol. 8B, *Taishō* vol. 34, No. T1718.
-- Zhiyi (智顗), *Miaofa Lianhua Jing Xuan yi* (妙法蓮華經玄義), "Third: Function" section, *Taishō* vol. 33, No. T1716.
+- Zhiyi (智顗), *Miaofa Lianhua Jing Xuan yi* (妙法蓮華經玄義), chapter explaining the name (fasc. 7), *Taishō* vol. 33, No. T1716.
 - Jizang (吉藏), *Fahua Yishu* (法華義疏) vol. 9, *Taishō* vol. 34, No. T1721.
 - Zhanran (湛然), *Miaofa Lianhua Jing Wenju Ji* (妙法蓮華經文句記) vol. 8C, *Taishō* vol. 34, No. T1719.
 

@@ -55,11 +55,11 @@ The answer of this paper: **T1579 constructs dāna-pāramitā through *lakṣa�
 
 ## II. Source Material
 
-### The Opening *ūbhāya* — the Full Nine
+### The Opening *uddāna* — the Full Nine
 
 The opening of T1579 fascicle 39 （施品第九） is remarkably concise:
 
-> "How does a bodhisattva accomplish the pāramitā of giving? The summary verse (*ūbhāya*) states: self-nature, all, difficulty, all-feature, good-person, all-mode, wish-fulfillment, this-and-next-life-happiness, purity — thus nine characteristics, briefly, is called giving." (T1579)
+> "How does a bodhisattva accomplish the pāramitā of giving? The summary verse (*uddāna*) states: self-nature, all, difficulty, all-feature, good-person, all-mode, wish-fulfillment, this-and-next-life-happiness, purity — thus nine characteristics, briefly, is called giving." (T1579)
 
 The sequence of the nine is not arbitrary. It carries an internal logic:
 
@@ -88,9 +88,9 @@ The sequence of the nine is not arbitrary. It carries an internal logic:
 
 **2. All-giving:** "All-giving has two categories: inner gift and outer gift. If a bodhisattva gives only the body, this is giving the inner gift alone. If a bodhisattva, out of compassion for beings who eat, vomit, and survive, feeds them their own vomited food — this is mixed inner and outer giving. If a bodhisattva gives all remaining that ought to be given — this is giving the outer gift alone." The core is the twofold: inner (body/self) and outer (all remaining possessions). T1579 immediately places severe limits:
 
-> "If a bodhisattva gives only the body, this is giving merely the inner gift. If a bodhisattva, out of compassion for beings who eat, vomit, and survive, feeds them their own vomited food — this is mixed inner and outer giving." ... "If a bodhisattva has pure intention in giving, and sees immeasurable benefiting-beings activities presently before them, even if one comes to request limb and joint, [the bodhisattva] should not give. Why? It is not that the bodhisattva's intention becomes impure, that the mind grows weak. Rather, for the bodhisattva's intention to become pure, one must give up the presently-before benefiting-beings-activities and give the body."
+> "If a bodhisattva gives only the body, this is giving merely the inner gift. If a bodhisattva, out of compassion for beings who eat, vomit, and survive, feeds them their own vomited food — this is mixed inner and outer giving." ... "If a bodhisattva's intention in the giving practiced is pure, and immeasurable activities benefiting beings are presently before them, then even if someone comes to request their limbs, [the bodhisattva] should not give. Why? It is not that this bodhisattva, with impure intention in the giving practiced and a mind grown faint, thinks: 'this may be given, this may not; this should be given, this should not.' A bodhisattva, in order to make the intention pure, must set aside the present activities benefiting beings and give parts of the body; because this bodhisattva's intention is already pure, they should not abandon the activities benefiting beings presently before them in order to give parts of the body."
 
-There is a crucial tension here: T1579 says "隨其所須，一切皆捨" (give everything as asked), yet also says "設有來求自身支節，不應施與" (do not give limbs even if asked). The reason is not "the body is essential for practice" but more subtle — if giving one's body prevents the execution of immeasurable benefiting activities, the trade-off itself is impure. The qualitative transformation of giving is not about *how much* one gives but about *pure intention*.
+There is a crucial tension here: T1579 says "隨其所欲，一切施與" (give all, as they wish), yet also says "設有來求自身支節，不應施與" (do not give limbs even if asked). The reason is not "the body is essential for practice" but more subtle — one whose intention is already pure need not purify it by giving the body, and if giving one's body prevents the execution of immeasurable benefiting activities, the trade-off itself is impure. The qualitative transformation of giving is not about *how much* one gives but about *pure intention*.
 
 **3. Difficult giving:** "This giving has three types: When a bodhisattva, with scarce wealth, endures poverty to give to others — this is the first difficult giving. When a bodhisattva, regarding beloved objects — deeply attached by nature, long-practiced, or objects of great grace or supreme excellence — lets go of deep obsession and gives — this is the second difficult giving. When a bodhisattva gives wealth obtained through extreme hardship — this is the third difficult giving." The core is three graded difficulties of giving: scarcity, attachment, and hardship — each a test of the capacity to let go.
 

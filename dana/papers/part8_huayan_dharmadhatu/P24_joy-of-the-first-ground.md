@@ -134,7 +134,7 @@ Nāgārjuna's treatment begins from a basic positioning:[^16]
 
 > "This mind is adorned, because merit is its provision. This mind is discriminating, because wisdom is its provision. This mind is rich and full, because giving is its provision. This mind is greatly resolved, because moral discipline is its provision. This mind is hard to thwart, because patience is its provision. This mind is hard to overcome, because energy is its provision. This mind is quiescent, because meditation is its provision. This mind is without affliction or harm, because wisdom is its provision."
 
-This is the correspondence of the six perfections at the opening of T1521 fascicle 1 — "giving as its provision" is the first of eight "provisions." Provision here is not a supplementary good deed but a necessary precondition of entering concentration. Nāgārjuna, through the provision-frame, positions *dāna* as the foundational resource of the bodhisattva path — not because *dāna* takes priority over the other five perfections, but because meritorious provision is the material of all subsequent cultivation-and-attainment.
+This is the correspondence of the six perfections at the opening of T1521 fascicle 1 — "giving as its provision" is the third of eight "provisions" (the first of the six perfections among them). Provision here is not a supplementary good deed but a necessary precondition of entering concentration. Nāgārjuna, through the provision-frame, positions *dāna* as the foundational resource of the bodhisattva path — not because *dāna* takes priority over the other five perfections, but because meritorious provision is the material of all subsequent cultivation-and-attainment.
 
 Great compassion, in Nāgārjuna's system, is the deeper source of motivation:[^17]
 
