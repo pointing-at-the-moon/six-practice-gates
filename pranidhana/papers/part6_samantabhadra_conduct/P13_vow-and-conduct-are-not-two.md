@@ -140,7 +140,7 @@ As for how this "not-two" vow fills itself full without interruption through tim
 
 [^11]: Ibid., p. 310b: "this vow is already conduct—hence 'conduct-vow'—unlike the ordinary person's empty, vacant pledge."
 
-[^12]: Ibid., p. 239b ("conduct arises in dependence on the vow").
+[^12]: Ibid., p. 239c ("conduct arises in dependence on the vow").
 
 [^13]: Gilbert Ryle, *The Concept of Mind* (London: Hutchinson, 1949). For "the ghost in the machine," "category mistake," and the "knowing-how / knowing-that" distinction, see chapters 1 and 2.
 

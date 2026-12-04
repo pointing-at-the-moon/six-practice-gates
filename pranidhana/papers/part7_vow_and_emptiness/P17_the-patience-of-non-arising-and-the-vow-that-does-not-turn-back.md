@@ -56,7 +56,7 @@ The thesis can be stated in a single line. The bodhisattva's vow does not turn b
 
 ### 2.1 The Patience of Non-Arising Is to Abide in the Stage of Non-Regression: The *Mahāprajñāpāramitā-śāstra*
 
-In the treatise literature of the Perfection-of-Wisdom tradition, "non-regression" and "the patience of non-arising" are not two free-standing notions that happen to be mentioned side by side. They are explicitly clasped together. In fascicle 77 of his *Mahāprajñāpāramitā-śāstra* (*Dà zhìdù lùn*), explaining why a bodhisattva is called *non-regressing*, Nāgārjuna identifies the patience of non-arising itself as the inner realization of one who abides in the non-regressing stage:[^1]
+In the treatise literature of the Perfection-of-Wisdom tradition, "non-regression" and "the patience of non-arising" are not two free-standing notions that happen to be mentioned side by side. They are explicitly clasped together. In fascicle 39 of his *Mahāprajñāpāramitā-śāstra* (*Dà zhìdù lùn*), explaining why a bodhisattva is called *non-regressing*, Nāgārjuna identifies the patience of non-arising itself as the inner realization of one who abides in the non-regressing stage:[^1]
 
 > "All the fruits and all the knowledge of the arhats and the pratyekabuddhas are, for the bodhisattva-mahāsattva, [encompassed within] the patience of non-arising.… Know that this bodhisattva … abides in the stage of non-regression."
 
@@ -168,7 +168,7 @@ This section marks off the four readings most likely to slip astray — using �
 
 [^p14b]: This volume's paper on Samantabhadra's vows of conduct (Part VI) took Paul Ricœur's analysis of keeping faith and self-constancy as a mirror, correcting the misreading that "fidelity is the strenuous keeping of one's promise." The angle taken from Marcel in the present paper (presence, rather than the tension of holding fast) is explicitly distinguished from it, and advances one layer further — to "even the present subject is unarisen."
 
-[^1]: *Mahāprajñāpāramitā-śāstra* (*Dà zhìdù lùn*), fascicle 77; Taishō vol. 25, no. 1509, p. 343b. Attributed to Nāgārjuna; translated by Kumārajīva, Later Qin. The citation is taken for the clasping of "the patience of non-arising is to abide in the stage of non-regression"; elisions are marked with ellipses.
+[^1]: *Mahāprajñāpāramitā-śāstra* (*Dà zhìdù lùn*), fascicle 39; Taishō vol. 25, no. 1509, p. 343b. Attributed to Nāgārjuna; translated by Kumārajīva, Later Qin. The citation is taken for the clasping of "the patience of non-arising is to abide in the stage of non-regression"; elisions are marked with ellipses.
 
 [^2]: *Avataṃsaka Sūtra* (the eighty-fascicle recension, *Dàfāngguǎng fó huáyán jīng*), fascicle 38, "Ten Grounds" chapter, the Eighth, the Immovable Ground; Taishō vol. 10, no. 279, p. 199a. Translated by Śikṣānanda, Tang.
 
@@ -199,7 +199,7 @@ This section marks off the four readings most likely to slip astray — using �
 
 | Short title | Full title | Taishō no. | Author / Translator | Locus used here |
 |------|------|-----------|---------|---------------|
-| *Mahāprajñāpāramitā-śāstra* | *Dà zhìdù lùn* | T1509 (vol. 25) | Nāgārjuna; tr. Kumārajīva | fasc. 77, p. 343b |
+| *Mahāprajñāpāramitā-śāstra* | *Dà zhìdù lùn* | T1509 (vol. 25) | Nāgārjuna; tr. Kumārajīva | fasc. 39, p. 343b |
 | *Avataṃsaka* (80-fasc.) | *Dàfāngguǎng fó huáyán jīng* | T0279 (vol. 10) | tr. Śikṣānanda | fasc. 38, pp. 199a / 200c ("Ten Grounds," the Eighth, Immovable Ground) |
 | *Daśabhūmika-vibhāṣā* | *Shízhù pípóshā lùn* | T1521 (vol. 26) | Nāgārjuna; tr. Kumārajīva | "Easy Practice" chapter (structural corroboration) |
 
@@ -212,5 +212,5 @@ This paper follows the preceding paper, *Vowing without a Vower* (P16), turning 
 *Paper:* PRANIDHANA-P17 · The Patience of Non-Arising and the Vow That Does Not Turn Back · **PRAṆIDHĀNA · Part VII · Vow and Emptiness**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates （六行門）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* Citations verified against the CBETA edition (Mahāprajñāpāramitā-śāstra T1509, fasc. 77, p. 343b; Avataṃsaka, 80-fasc., T0279, fasc. 38, pp. 199a / 200c, Eighth Ground; Daśabhūmika-vibhāṣā T1521, Easy-Practice chapter). Sanskrit terms follow standard transcription and are given for reference only.
+*CBETA collation:* Citations verified against the CBETA edition (Mahāprajñāpāramitā-śāstra T1509, fasc. 39, p. 343b; Avataṃsaka, 80-fasc., T0279, fasc. 38, pp. 199a / 200c, Eighth Ground; Daśabhūmika-vibhāṣā T1521, Easy-Practice chapter). Sanskrit terms follow standard transcription and are given for reference only.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

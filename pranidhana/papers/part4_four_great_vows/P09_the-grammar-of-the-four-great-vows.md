@@ -92,7 +92,7 @@ The closing words — "the mind once aroused, deeds must come to fill the vow" �
 
 ### 2.3 The Bifurcation of Compassion: Compassion upon Suffering-and-Origin, Loving-Kindness upon Path-and-Cessation
 
-The grammar of the four vows has a deeper layer still. The *Mohe Zhiguan*, fascicle six — spoken by Zhiyi, recorded by Guanding — ties the raising of the four vows to a bifurcation of loving-kindness and compassion:[^4]
+The grammar of the four vows has a deeper layer still. The *Mohe Zhiguan*, fascicle five — spoken by Zhiyi, recorded by Guanding — ties the raising of the four vows to a bifurcation of loving-kindness and compassion:[^4]
 
 > "Thereupon, raising great compassion, one raises two vows: 'sentient beings are numberless; I vow to liberate them; afflictions are without number; I vow to sever them.' … Now, for the first time, comprehending, one therefore raises great loving-kindness and raises two vows, namely: 'dharma-gates are measureless; I vow to know them; the unsurpassed Buddha-Way; I vow to accomplish it.'"[^5]
 
@@ -183,11 +183,11 @@ The structural significance of this passage lies exactly in this: it moves the *
 
 [^3]: The non-dual structure of vow and deed in "deeds come to fill the vow" is only signposted here; its unfolding (how deeds fill the vow, how the vow steers deeds, down to the sense of unbroken continuity thought after thought without weariness) belongs to the papers on Samantabhadra's vows-and-conduct in the volume's later parts.
 
-[^4]: *Mohe Zhiguan*, spoken by Zhiyi, recorded by Guanding, Taishō vol. 46, No. 1911, fascicle six, p. 56a. The *Mohe Zhiguan*, spoken by Zhiyi and taken down by his disciple Guanding, is unlike the *Digest* (a later redaction): it is a first-hand text of Tiantai's doctrine of cessation-and-contemplation.
+[^4]: *Mohe Zhiguan*, spoken by Zhiyi, recorded by Guanding, Taishō vol. 46, No. 1911, fascicle five, p. 56a. The *Mohe Zhiguan*, spoken by Zhiyi and taken down by his disciple Guanding, is unlike the *Digest* (a later redaction): it is a first-hand text of Tiantai's doctrine of cessation-and-contemplation.
 
-[^5]: Ibid., fascicle six, p. 56a. The wording of the citation — "afflictions are without *number*; I vow to sever them," "dharma-gates are measureless; I vow to *know* them" (number / know) — differs slightly from the current form ("inexhaustible," "I vow to study them"); here the original wording of the *Mohe Zhiguan* is followed (see the correction in Section V). Note also: a little later on the same page (p. 56a) there are lines such as "I vow to deliver beings empty as space" and "within the no-existent I yet seek it," arguing on the side of the "actionless" and "emptiness" — another face of the four vows (their incompletability and actionlessness), not taken up by this paper and reserved for dedicated treatment in the next.
+[^5]: Ibid., fascicle five, p. 56a. The wording of the citation — "afflictions are without *number*; I vow to sever them," "dharma-gates are measureless; I vow to *know* them" (number / know) — differs slightly from the current form ("inexhaustible," "I vow to study them"); here the original wording of the *Mohe Zhiguan* is followed (see the correction in Section V). Note also: a little later on the same page (p. 56a) there are lines such as "I vow to deliver beings empty as space" and "within the no-existent I yet seek it," arguing on the side of the "actionless" and "emptiness" — another face of the four vows (their incompletability and actionlessness), not taken up by this paper and reserved for dedicated treatment in the next.
 
-[^6]: Ibid., fascicle six, p. 9b. "Drawing out the two sufferings" means drawing out, by great compassion, the suffering subsumed under the two truths of suffering and origin; "bestowing the two joys" means bestowing, by great loving-kindness, the joy toward which the two truths of path and cessation tend.
+[^6]: Ibid., fascicle one, p. 9b. "Drawing out the two sufferings" means drawing out, by great compassion, the suffering subsumed under the two truths of suffering and origin; "bestowing the two joys" means bestowing, by great loving-kindness, the joy toward which the two truths of path and cessation tend.
 
 [^p_sila]: The correspondence of the four vows to the Three Pure Precepts (restraining-conduct, gathering-the-good, gathering-beings) is argued on the side of the precept-essence of the bodhisattva precepts; see this series' precept volume, *The Four Vows and the Threefold Pure Precepts — How a Vow Is Gathered into Precept* (SĪLA · P12). That paper's concern is the precept side, on a different axis from this paper's concern with "the active voice of the Four Truths."
 
