@@ -459,7 +459,7 @@ Washing mind-filth, reviving the decaying wind -- this is dharma-giving's core: 
 
 [^19]: X12n0275, p0459a04. Zhijian directly judged "destroying the teaching."
 
-[^20]: X13n0285, p0370a05-a08. Ouyi, *Wenju*, fasc. 10.
+[^20]: X13n0285, p0370a05-a08. Ouyi, *Wenju*, fasc. 9.
 
 [^21]: T19n0945, p0151b01-09.
 

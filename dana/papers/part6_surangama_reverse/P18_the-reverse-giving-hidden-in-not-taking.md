@@ -82,7 +82,7 @@ To understand the *Śūraṅgama*'s sharpening of not-stealing, one must first e
 
 ### 2.1 The Fifth Precept, Second: The Standard Formula of adinnādāna
 
-The most stable Chinese formula for not-stealing in the Āgama corpus is the *Madhyama Āgama* formula of "abandoning not-giving, cutting off not-giving, taking only what is given, delighting in giving." In the *Upāsaka Sūtra* (T0026, ch.33), this is the second of the five dharma for the holy lay disciple:[^6]
+The most stable Chinese formula for not-stealing in the Āgama corpus is the *Madhyama Āgama* formula of "abandoning not-giving, cutting off not-giving, taking only what is given, delighting in giving." In the *Upāsaka Sūtra* (T0026, fasc. 30), this is the second of the five dharma for the holy lay disciple:[^6]
 
 > "The holy lay disciple abandons not-giving, cuts off not-giving, takes only what is given, delights in taking what is given, constantly practices giving with joy and non-avarice, hoping for no return, not covered by what is stolen, constantly protecting the self."[^7]
 
@@ -267,9 +267,9 @@ The thread from precept-body flowing to giving-body is planted in Mañjuśrī's 
 
 [^4]: P16 *The Silence of the Heart Sūtra* argues that the *Heart Sūtra*'s "no wisdom, no attainment" is the summary statement of the six pāramitās; the absence of giving in the *Heart Sūtra*'s text is an active choice.
 
-[^5]: *Vajracchedikā-prajñāpāramitā Sūtra*, T08n0235, p0152c14. 「應無所住行於布施」
+[^5]: *Vajracchedikā-prajñāpāramitā Sūtra*, T08n0235, p0749a12–13. 「應無所住行於布施」
 
-[^6]: The *Madhyama Āgama* T0026 ch.33 *Upāsaka Sūtra* gives "abandoning not-giving, cutting off not-giving, taking only what is given, delighting in giving" as the second of the five precepts.
+[^6]: The *Madhyama Āgama* T0026 fasc. 30 *Upāsaka Sūtra* gives "abandoning not-giving, cutting off not-giving, taking only what is given, delighting in giving" as the second of the five precepts.
 
 [^7]: *Madhyama Āgama*, ch.33, T01n0026, p0616b20–b23.
 

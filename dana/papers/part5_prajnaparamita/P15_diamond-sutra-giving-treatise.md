@@ -199,7 +199,7 @@ The final merit passage in the sūtra:
 > "Subhūti! If a bodhisattva offers the seven jewels of a Ganges-sand number of worlds to practice giving; and if another person comprehends that all dharmas are non-self and attains the patience of realization, this bodhisattva's merit surpasses the former merit of that bodhisattva. Subhūti! Because bodhisattvas do not receive merit."
 > Subhūti asked the Buddha: "World-Honored One! How do bodhisattvas not receive merit?"
 > "Subhūti! The merit that bodhisattvas produce should not be clung to; therefore it is said that they do not receive merit."
-> -- T0235, CBETA T08n0235 0752a25–b01[^10]
+> -- T0235, CBETA T08n0235 0752a25–b02[^10]
 
 "Non-reception of merit" does not mean "not obtaining merit," but "not clinging to merit." This is the attitude after giving in non-abiding giving: merit still arises, but the giver does not grasp it. This forms a complete circuit with the earlier "because merit is not, the Tathāgata says merit is great" -- because merit lacks inherent nature, it is not worth clinging to; because it is not worth clinging to, it can be obtained non-abidingly.
 
@@ -410,7 +410,7 @@ T0235 closes with "not grasping marks, thus and so immovable" -- this is the con
 
 [^9]: *Vajracchedikā-prajñāpāramitā-sūtra*, T0235, CBETA T08n0235 0751b09–b12. The paradox of adorning Buddha-lands -- "If a bodhisattva says 'I shall adorn Buddha-lands,' that person is not a bodhisattva."
 
-[^10]: *Vajracchedikā-prajñāpāramitā-sūtra*, T0235, CBETA T08n0235 0752a25–b01. The "non-reception of merit" passage -- non-clinging to merit after giving.
+[^10]: *Vajracchedikā-prajñāpāramitā-sūtra*, T0235, CBETA T08n0235 0752a25–b02. The "non-reception of merit" passage -- non-clinging to merit after giving.
 
 [^11]: *Vajracchedikā-prajñāpāramitā-śāstra*, by the Bodhisattva Vasubandhu, translated in the Yuan Wei period by Bodhiruci, *Taishō Tripiṭaka* Vol. 25, No. 1511. T25n1511, p.0782b14–16. Vasubandhu's three-layer analysis of "without abiding" (not clinging to oneself / not clinging to repayment / not clinging to the fruit of giving), the systematic interpretive foundation for the later "emptiness of the three spheres."
 

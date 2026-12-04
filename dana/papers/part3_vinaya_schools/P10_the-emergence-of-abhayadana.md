@@ -265,9 +265,9 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 ## Footnotes
 
-[^1]: *Mūlasarvāstivāda-vinaya* (*Gēnběn shuō yíqiè yǒubù pí-nài-yē* 《根本說一切有部毘奈耶》), *juan* 6, translated by Yijing (義淨), Tang dynasty, Taishō vol. 23, no. 1442, p. 656a–b. The scene in which a householder reports to his wife; the pursuer negates, in the interrogative mood, the *vihāra*'s social-idiomatic status as a sanctuary from pursuit.
+[^1]: *Mūlasarvāstivāda-vinaya* (*Gēnběn shuō yíqiè yǒubù pí-nài-yē* 《根本說一切有部毘奈耶》), *juan* 28, translated by Yijing (義淨), Tang dynasty, Taishō vol. 23, no. 1442, p. 0780b14–16. The scene in which the unbelieving householder questions a bystander; the pursuer negates, in the interrogative mood, the *vihāra*'s social-idiomatic status as a sanctuary from pursuit.
 
-[^2]: Same *vinaya*, *juan* 28 (p. 775a–b, "one man reports to his friend") and *juan* 38 (p. 835b, within the prophecy-of-future-Buddhas formula invoking "the Fearlessness-Giving Tathāgata"). The three occurrences share the same rhetorical structure.
+[^2]: Same *vinaya*, *juan* 28 (p. 775a–b, "one man reports to his friend") and *juan* 38 (p. 835b–c, within the prophecy-of-future-Buddhas formula invoking "the Fearlessness-Giving Tathāgata"). The three occurrences share the same rhetorical structure.
 
 [^3]: *Dà zhìdù lùn* 《大智度論》, *juan* 14, "Explanation of the Remainder of the *Śīla-pāramitā* Section" (釋初品中尸羅波羅蜜義之餘), composed by Nāgārjuna, translated by Kumārajīva, Later Qin, Taishō vol. 25, no. 1509, p. 163b04–14.
 
@@ -295,7 +295,7 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 [^15]: *Mūlasarvāstivāda-vinaya*, *juan* 30, "The Training Rule on Water-with-Living-Creatures" 〈用蟲水學處〉 rule 19, Taishō vol. 23, no. 1442, p. 784a–b. In this *vinaya*'s internal organization, the compassion-rationale of the rain-retreat has been redistributed into the neighbouring "water-with-living-creatures" training rule — an editorial reorganization rather than a deletion.
 
-[^16]: *Sìfēn lǜ* 《四分律》, *juan* 2, *Pārājika* 3, Taishō vol. 22, no. 1428, p. 575c–576a; the five Chinese *vinaya*s converge on this rule, with the Vesālī episode of sixty bhikkhus' mis-directed foulness-meditation included. T1425 *juan* 4 preserves the fullest narrative of "Migalaṇḍika the mendicant and Māra's instigation" (p. 255b–256a).
+[^16]: *Sìfēn lǜ* 《四分律》, *juan* 2, *Pārājika* 3, Taishō vol. 22, no. 1428, p. 575c–576a; the five Chinese *vinaya*s converge on this rule, with the Vesālī episode of sixty bhikkhus' mis-directed foulness-meditation included. T1425 *juan* 4 preserves the fullest narrative of "Migalaṇḍika the mendicant and Māra's instigation" (p. 254b11 ff.).
 
 [^17]: *Sìfēn lǜ*, *juan* 16, *pācittiya* 61, the rule against taking animal life, Taishō vol. 22, no. 1428, p. 677a–b; *Shísòng lǜ*, *juan* 16, the Kāḷudāyī-shoots-birds origin, Taishō vol. 23, no. 1435, p. 115a–c.
 

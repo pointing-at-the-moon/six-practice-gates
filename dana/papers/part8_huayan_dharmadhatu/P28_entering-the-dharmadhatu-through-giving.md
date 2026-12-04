@@ -309,7 +309,7 @@ Three correctives run through the paper:
 
 [^14]: *Avataṃsaka-sūtra* (forty-fascicle), fascicle thirty-nine, "Chapter on Entering the Inconceivable Realm of Liberation: Samantabhadra's Practice-and-Vow," *Taishō* vol. 10, No. T0293, p.0841a07–16. This passage and T0279 p.0441c11–19 use the same causal components: "one letter or phrase," "relinquishing," and "sought and acquired." The corresponding close in T0278 does not contain this wording.
 
-[^15]: Fazang, *Wujiao zhang*, fascicle four, gate of "pure-and-mixed both fully endowed," *Taishō* vol. 45, No. T1866, p.0508a18–22. Fazang takes giving as the worked example of "pure."
+[^15]: Fazang, *Wujiao zhang*, fascicle four, gate of "pure-and-mixed both fully endowed," *Taishō* vol. 45, No. T1866, p.0506c12–15. Fazang takes giving as the worked example of "pure."
 
 [^16]: Fazang, base text, with Song Chengqian's notes, *Huayan jing jin shizi zhang zhu*, *Taishō* vol. 45, No. T1881, p.0669c14–15 and p.0670a03–04. "As one act of giving gathers all practices" and "this illustrates: giving is the nine perfections; the many practices are one practice" are Chengqian's glosses, not Fazang's base text. The second gloss's marker "this illustrates" (喻) identifies the relation as an illustration of mutual inclusion.
 

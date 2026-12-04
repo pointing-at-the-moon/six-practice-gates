@@ -259,7 +259,7 @@ One final cross-volume forward pointer, an anchor for what follows, must be set 
 
 [^1]: The destination-posture treatment of P28 is set out in "Entering the Dharmadhātu through Giving: Dharma-Realm, Infinite Interpenetration, and Samantabhadra's Self-Disclosure" (DĀNA P28).
 
-[^2]: *Mahāprajñāpāramitā-śāstra*, fascicle 11, T1509 p.0145c. This articulation serves as the doctrinal anchor of the paper's hierarchical-not-condemnatory discipline and is referred to repeatedly in section IV.2.
+[^2]: *Mahāprajñāpāramitā-śāstra*, fascicle 11, T1509 p.0141a11–12. This articulation serves as the doctrinal anchor of the paper's hierarchical-not-condemnatory discipline and is referred to repeatedly in section IV.2.
 
 [^3]: The enumeration of the seven *bojjhaṅga* appears in many places in the *Saṃyukta-āgama*, fascicle 26, T0099. Its cross-reference to NIAN's *satipaṭṭhāna* exposition (NIAN P22/P23/P25) is noted here only in passing and not expanded.
 

@@ -366,7 +366,7 @@ The door to the Joyful Ground is not the result of contemplating Indra's net but
 
 [^14]: T26n1522, fascicle 2. Vasubandhu's commentary restates the sūtra-text and supplies a gloss.
 
-[^15]: Fazang, T1733, fascicle 10, p. 0023b25–c02. "Great compassion as forerunner is the cause of secure abiding; all that the bodhisattva does is for the sake of sentient beings; compassion is the root of practice, hence it is called the forerunner."
+[^15]: Fazang, T1733, fascicle 10, p. 0305a08–09. "First, great compassion as forerunner is the cause of secure abiding; all that the bodhisattva does is for the sake of sentient beings; compassion is the root of practice, hence it says 'compassion as forerunner.'" (Chengguan's *Huayan jing shu*, fascicle 34, T35n1735 p. 0760b02–03, follows this with the wording 故言為首.)
 
 [^16]: T26n1521, p. 0025a03–a07 (fascicle 1). The six perfections as the eight provisions.
 
