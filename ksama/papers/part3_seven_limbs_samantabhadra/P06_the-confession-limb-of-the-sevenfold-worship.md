@@ -148,13 +148,13 @@ Second, the purification of fault is the precondition of seeing the Buddhas and 
 >
 > *Because the fault is purified, these Buddha-Bhagavāns will appear before him. … If a bodhisattva constantly holds in mind the names of these Buddha-Tathāgatas, and at the three times of day and night turns the practice of the true Dharma, departing from those faults he attains samādhi; this is called the practice of repentance and of the counteracting force.*[^8]
 
-"Because the fault is purified, the Buddhas appear"; "departing from those faults he attains samādhi" — the order is clear: purify the fault first, and the Buddhas appear; depart from the fault first, and then samādhi is attained. ⟨The content of "attaining samādhi" belongs to the volume on concentration (SAMĀDHI); the paper takes only the one line establishing the causal relation "purify-fault → attain-concentration," and does not develop the science of concentration itself.⟩ This makes the reason for confession's *primacy* fully plain: without purity there is no seeing the Buddhas, no gathering of provisions, no attaining of concentration. Confession is not the polite overture of worship; it is the causal ground of everything that follows.
+"Because the fault is purified, these Buddha-Bhagavāns will appear before him"; "departing from those faults he attains samādhi" — the order is clear: purify the fault first, and the Buddhas appear; depart from the fault first, and then samādhi is attained. ⟨The content of "attaining samādhi" belongs to the volume on concentration (SAMĀDHI); the paper takes only the one line establishing the causal relation "purify-fault → attain-concentration," and does not develop the science of concentration itself.⟩ This makes the reason for confession's *primacy* fully plain: without purity there is no seeing the Buddhas, no gathering of provisions, no attaining of concentration. Confession is not the polite overture of worship; it is the causal ground of everything that follows.
 
 Third, concealment turns roots-of-good into fault. The treatise carries a further admonition:
 
-> ……若不發露於佛覆藏，而翻彼善說為罪性；於彼罪惱行懺除者，由此無罪而獲福喜。
+> ……若不發露於佛覆藏，而翻彼善說為罪性。復次於彼罪惱行懺除者，由此無罪而獲福喜。
 >
-> *… If one does not disclose but conceals before the Buddhas, it turns even what was well-spoken into the nature of fault; whereas one who, regarding that fault and affliction, practices confession-and-removal, by this becomes faultless and gains the joy of merit.*[^9]
+> *… If one does not disclose but conceals before the Buddhas, it turns even what was well-spoken into the nature of fault. Further, one who, regarding that fault and affliction, practices confession-and-removal, by this becomes faultless and gains the joy of merit.*[^9]
 
 Concealment is not merely "not-yet-purified"; it is *corrosive* — it can "turn even what was well-spoken into the nature of fault," converting what might have become good into fault. Conversely, one who discloses and removes by confession "becomes faultless and gains the joy of merit." This confirms, from the negative side, the "leaking vessel" of §II: if the vessel is unclean (concealment within), the merit poured in not only drains away but turns back into fault. So confession must clear the ground *before* the gathering of merit.
 
@@ -205,7 +205,7 @@ Third, the return-to-purity — the fruit of disclosure. The text gives its frui
 >
 > *If the bodhisattva can purify these faults, then the Buddhas will manifest their bodies to him … / If the bodhisattva can recite all the names of those Buddhas, constantly performing the three events by day and night, he gains release from transgression and from all remorse, and attains samādhi.*[^13]
 
-"Having purified these faults, the Buddhas manifest their bodies" — exactly corresponding to §IV's *Śikṣāsamuccaya* line, "because the fault is purified, the Buddhas appear." "Gains release from transgression and from all remorse" — the word "remorse" here (*kukkucca*, the unsettled mind of after-regret) ties back to the "remorse" distinguished earlier in this volume. (The "attains samādhi" belongs to the volume on concentration and is not developed here.)
+"Having purified these faults, the Buddhas at that time manifest their bodies for him" — exactly corresponding to §IV's *Śikṣāsamuccaya* line, "because the fault is purified, these Buddha-Bhagavāns will appear before him." "Gains release from transgression and from all remorse" — the word "remorse" here (*kukkucca*, the unsettled mind of after-regret) ties back to the "remorse" distinguished earlier in this volume. (The "attains samādhi" belongs to the volume on concentration and is not developed here.)
 
 More striking still: the *Vinaya-viniścaya* appends to this confession-rite a verse that compresses the whole sevenfold worship into a single quatrain:
 

@@ -138,7 +138,7 @@ And all of this is still only the *gate* of phenomenal repentance, not its summi
 
 [^4]: *Dharmaguptaka Vinaya* （《四分律》）， Invitation *khandhaka*, fascicle 37, Taishō Tripiṭaka vol. 22, no. 1428.
 
-[^5]: *Mahīśāsaka Vinaya* (《五分律》), fascicle 19, Taishō Tripiṭaka vol. 22, no. 1421 ("if you have seen my offense, if you have heard my offense, if you suspect my offense, out of compassion speak the invitation," said three times); *Mahāsāṃghika Vinaya* (《摩訶僧祇律》), fascicle 27, no. 1425 ("offense seen, heard, suspected … out of compassion"); *Sarvāstivāda Vinaya* (《十誦律》), fascicle 23, no. 1435 ("by three matters one asks another to speak the invitation: offense seen, heard, or suspected").
+[^5]: *Mahīśāsaka Vinaya* (《五分律》), fascicle 19, Taishō Tripiṭaka vol. 22, no. 1421 ("if you have seen my offense, if you have heard my offense, if you suspect my offense, out of compassion speak the invitation," said three times); *Mahāsāṃghika Vinaya* (《摩訶僧祇律》), fascicle 27, no. 1425 ("offense seen, heard, suspected … out of compassion"); *Sarvāstivāda Vinaya* (《十誦律》), fascicle 23, no. 1435 ("by three matters one asks another to speak the invitation. Which three? Offense seen, heard, or suspected").
 
 [^6]: Mv IV *Pavāraṇākkhandhaka*, SuttaCentral `pli-tv-kd4:1.14`, Mahāsaṅgīti edition (CC0) / Brahmali English translation (CC0).
 
