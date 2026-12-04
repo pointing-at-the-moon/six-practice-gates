@@ -201,7 +201,7 @@ This volume's treatment of the precept has been written, all the way from the co
 
 [^1]: The closing forward-pointer of the preceding paper (SĪLA P23, *Three-Circle Emptiness Applied to Sīla*), taken up here verbatim: once prajñā's breaking of the mark is complete and sign-less keeping has made the mind no longer moved by grasping at marks, this "unmoved" is the preliminary to entering concentration; whence the question—how does the sign-less precept turn from "the completeness of breaking the mark" into "the preliminary to entering concentration"? The three wheels of the precept being empty, how is this still-and-empty mind taken up and turned into the gate of concentration? §I begins from this question.
 
-[^2]: *Śūraṅgama Sūtra* (*Dà fódǐng shǒulèngyán jīng*), fasc. 6, T19n0945, p0131b13–15 (trans. Pāramiti, with Fang Rong as amanuensis). Chinese: 「佛告阿難：『汝常聞我毘奈耶中，宣說修行三決定義，所謂攝心為戒、因戒生定、因定發慧，是則名為三無漏學。』」 Note 攝心為戒 is rendered "gathering in the mind is the precept," not generic "keeping precepts."
+[^2]: *Śūraṅgama Sūtra* (*Dà fódǐng shǒulèngyán jīng*), fasc. 6, T19n0945, p0131c13–15 (trans. Pāramiti, with Fang Rong as amanuensis). Chinese: 「佛告阿難：『汝常聞我毘奈耶中，宣說修行三決定義，所謂攝心為戒、因戒生定、因定發慧，是則名為三無漏學。』」 Note 攝心為戒 is rendered "gathering in the mind is the precept," not generic "keeping precepts."
 
 [^3]: The distinction between "what the sūtra states directly" and "what this paper reads out / names" is this series' consistent own-it discipline: the four severances, the four metaphors, and the capstone "pure as ice and frost" are the sūtra's words; the naming of the four as "load-bearing interface / hinge" is this paper's reading of the sūtra's structure.
 

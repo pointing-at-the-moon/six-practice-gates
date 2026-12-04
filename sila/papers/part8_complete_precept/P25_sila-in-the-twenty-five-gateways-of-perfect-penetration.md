@@ -182,7 +182,7 @@ Yet here a new question arises, left for the next paper. If the precept can be a
 
 [^1]: *Śūraṅgama Sūtra* (*Dà fódǐng shǒulèngyán jīng*), fasc. 6, T19n0945, p0130a (trans. Pāramiti, with Fang Rong as amanuensis). Chinese: 「汝今觀此二十五無學諸大菩薩及阿羅漢，各說最初成道方便，皆言修習真實圓通，彼等修行，實無優劣、前後差別。」 The four pure and clear instructions—"gathering in the mind is the precept; from the precept concentration is born; from concentration wisdom is unveiled"—appear in the same fascicle at p0131c, and were treated in the preceding paper of this series, *Ethics as the Ground of Samādhi* (SĪLA P24).
 
-[^2]: On the fascicle order: the Twenty-Five Gateways chapter runs from fascicle 5 into the first half of fascicle 6 (the chapter closing at "turning the hearing to hear one's own nature … the one road to nirvāṇa," T19n0945, fasc. 6, p0131b), whereas the four pure and clear instructions stand in the latter part of fascicle 6, at p0131c—the gateways chapter is thus *prior* to the four instructions. Mañjuśrī's selection of the ear-faculty as fitted to the Sahā world, "the true teaching-substance of this region lies in the purity of hearing in sound," is in the same fascicle at p0130b.
+[^2]: On the fascicle order: the Twenty-Five Gateways chapter runs from fascicle 5 into the first half of fascicle 6 (the chapter closing at "turning the hearing to hear one's own nature … the one road to nirvāṇa," T19n0945, fasc. 6, p0131b), whereas the four pure and clear instructions stand in the latter part of fascicle 6, at p0131c—the gateways chapter is thus *prior* to the four instructions. Mañjuśrī's selection of the ear-faculty as fitted to the Sahā world, "the true teaching-substance of this region lies in the purity of hearing in sound," is in the same fascicle at p0130c.
 
 [^3]: The grouping of the twenty-five gateways under "six objects, five faculties, six consciousnesses, seven elements" to make up the number twenty-five is the organizing convenience of later commentary (e.g., Zixuan's *Subcommentary on the Meaning of the Śūraṅgama* and the like), not a category the *Śūraṅgama*'s own text establishes. This paper cites the classification only for convenience of exposition, and rests no argument upon unverified commentarial line-numbers.
 
@@ -228,7 +228,7 @@ Yet here a new question arises, left for the next paper. If the precept can be a
 | No. | Source | Locus | Use |
 |---|---|---|---|
 | T19n0945 (fasc. 5) | *Śūraṅgama Sūtra* · the three precept-gateways | p0126a–0127b | Mahākāśyapa / dhutaṅga (p0126a); Upāli / body→mind (p0127a); Ucchuṣma / precept-fire (p0127a–b); Samantabhadra interface (p0126b) |
-| T19n0945 (fasc. 6) | *Śūraṅgama Sūtra* · the Buddha's verdict | p0130a–0131c | "without superiority or inferiority, before or after"; "the nature one returns to is without a second; the skillful means are many doors" (p0130a); Mañjuśrī's ear-faculty selection (p0130b); the gateways close at "turning the hearing" (p0131b); the four pure instructions (p0131c) |
+| T19n0945 (fasc. 6) | *Śūraṅgama Sūtra* · the Buddha's verdict | p0130a–0131c | "without superiority or inferiority, before or after"; "the nature one returns to is without a second; the skillful means are many doors" (p0130a); Mañjuśrī's ear-faculty selection (p0130c); the gateways close at "turning the hearing" (p0131b); the four pure instructions (p0131c) |
 | T10n0293 | *Vows of Samantabhadra's Practice* | — | the offering of practising-as-taught (如說修行供養), interface only |
 
 ---

@@ -326,7 +326,7 @@ The question of the precept-substance — from early Buddhism, where no such ind
 
 [^18]: *Cheng weishi lun*, fascicle 4, the manas's content-flip before and after the transformation (the grasped mark of a self → the mark of no-self); *Taishō* vol. 31, No. 1585, p. 0022a21–23. The turning of consciousness into the wisdom of equality is in fascicle 10, p. 0056a17–18.
 
-[^19]: *Cheng weishi lun*, fascicle 4, "no tainted path can subdue [them]; the noble path of the three vehicles has the power to subdue them — for the genuine insight of no-self runs counter to the grasping at a self"; *Taishō* vol. 31, No. 1585, p. 0023c24–25. That the manas's afflictions are innate, not severed by the path of seeing, and are cut suddenly at the adamantine samādhi, is in the same fascicle, p. 0024a01–05.
+[^19]: *Cheng weishi lun*, fascicle 5, "no tainted path can subdue [them]; the noble path of the three vehicles has the power to subdue them — for the genuine insight of no-self runs counter to the grasping at a self"; *Taishō* vol. 31, No. 1585, p. 0023c24–25. That the manas's afflictions are innate, not severed by the path of seeing, and are cut suddenly at the adamantine samādhi, is in the same fascicle, p. 0024a01–05.
 
 [^20]: *Mahāyānasaṃgraha*, the hearing-perfuming "gradually increasing through low, middle, high grades … the basis transformed," with the express judgment that it is "comprised within the dharma-body and the liberation-body" and "not the ālaya"; *Taishō* vol. 31, No. 1594, p. 0136c21–22. The substance is supramundane and undefiled — *not* the tainted precept-seed (see §III.3 and §V).
 
