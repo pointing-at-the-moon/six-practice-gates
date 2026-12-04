@@ -240,7 +240,7 @@ Shihui (*師會*), late Tang, further elaborated in his *Prajñāpāramitā-hṛ
 
 Wŏnch'ŭk (*圓測*) offers another angle of understanding in his *Prajñāpāramitā-hṛdaya-sūtra-stotra* (《般若波羅蜜多心經贊》):
 
-> 「如《法華》曰為諸菩薩說六度法，今此經中為顯法空遣智、斷門。」[^18]
+> 「如《法華經》，為諸菩薩說六度法，今此經中為顯法空遣智、斷門。」[^18]
 
 The Heart Sūtra's function is "為顯法空" (revealing dharmatā śūnyatā) — revealing the emptiness of all dharmas. Its "遣智、斷門" (transcending knowledge, cutting off conceptualization) is the path of transcending conceptualized wisdom and cutting off all discrimination. The unfolding of the six pāramitās belongs to the *Saddharma-puṇḍarīka-sūtra* and the broad canon; the Heart Sūtra's task is only to reveal the emptiness foundation upon which the six pāramitās rest.[^19]
 

@@ -195,7 +195,7 @@ T1604 does not address the problem of giving through "三輪體空" but through 
 
 The most crucial here is the seventh: "Dispersion has two types: (a) downward dispersion, seeking the lesser vehicle; (b) conceptual dispersion, conceptualizing the three wheels."[^12]
 
-T1604 locates "conceptualizing the three wheels" as a form of vikalpa (conceptual dispersion) — this directly corresponds to T1509's trilakṣaṇa-śūnya: conceptualizing the three wheels = grasping the three wheels = grasping = obstacle to pāramitā. But T1604's solution differs: T1509 says to contemplate giver, recipient, and gift — the three matters — as unobtainable; T1604 says "use non-conceptual wisdom to transcend the seven attachments."
+T1604 locates "conceptualizing the three wheels" as a form of vikalpa (conceptual dispersion) — this directly corresponds to T1509's trilakṣaṇa-śūnya: conceptualizing the three wheels = grasping the three wheels = grasping = obstacle to pāramitā. But T1604's solution differs: T1509 says to contemplate giver, recipient, and gift — the three matters — as unobtainable; T1604 makes non-conceptual wisdom the means of the three wheels' purity (fascicle 7), and separately says that giving "departs from the seven attachments" (fascicle 8).
 
 > "Three-wheel purification — this purification comes from non-conceptual wisdom as the means."[^13]
 

@@ -67,7 +67,7 @@ This section lays evidence in five strata corresponding to the four-layer core a
 
 The very structure of the *Liù dù jí jīng* 《六度集經》 (T0152, translated by Kāng Sēnghuì 康僧會 in the Wu state, ca. 251 CE) — eight fascicles, each titled by one of six perfections — is itself an argument. The opening fascicle gives the canonical list:
 
-> 「菩薩六度無極高行……一曰布施，二曰持戒，三曰忍辱，四曰精進，五曰禪定，六曰明度無極高行。」[^3]
+> 「菩薩六度無極難逮高行……一曰布施，二曰持戒，三曰忍辱，四曰精進，五曰禪定，六曰明度無極高行。」[^3]
 >
 > "The bodhisattva's six lofty practices of *dù-wújí* (the perfections that ferry without limit): first, giving; second, observance of precepts; third, patience; fourth, energy; fifth, meditative absorption; sixth, the lofty practice of *míng-dù-wújí* (the wisdom that ferries without limit)." (translation mine)
 

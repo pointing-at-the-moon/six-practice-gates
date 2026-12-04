@@ -104,13 +104,13 @@ There is a crucial tension here: T1579 says "隨其所欲，一切施與" (give 
 
 **8. This-and-next-life-happiness giving** (abbreviated "second-life happiness" in the opening verse): "This giving has nine phases: wealth-giving, fearlessness-giving, dharma-giving — collectively named as giving that enables beings' this-life and next-life happiness. Wealth-giving is giving excellent, pure, Dharma-consistent wealth, subduing the defilement of stinginess and the defilement of hoarding. Fearlessness-giving is liberating beings from the fears of lions, tigers, wolves, ghosts, kings, thieves, water, and fire. Dharma-giving is teaching without distortion, teaching in accordance with reality, and exhorting the practice of training. All nine are thus named." The nine phases center on the triad of wealth-giving, fearlessness-giving, and dharma-giving, extended into six sub-elaborations of subduing specific obsessions. This-life welfare (wealth/fearlessness) and next-life welfare (dharma) converge here.
 
-**9. Purified giving:** "What is purified giving? It is ten phases of purity."
+**9. Purified giving:** "What is the bodhisattva's purified giving? Know that this giving has ten aspects."
 
 ### The Ten Phases of Purity
 
 T1579 is most detailed on purified giving:
 
-> "The ten phases of purity: non-abiding giving, non-grasping giving, non-accumulating giving, non-exalting giving, non-relying giving, non-weakening giving, non-superficial giving, non-bias giving, non-hoping-for-gratitude giving, non-seeking-retribution giving."
+> "[The ten aspects, numbered first through tenth in the text:] non-abiding giving, non-grasping giving, non-accumulating giving, non-exalting giving, non-relying giving, non-weakening giving, non-superficial giving, non-bias giving, non-hoping-for-gratitude giving, non-seeking-retribution giving."
 
 The ten phases divide into three groups:
 

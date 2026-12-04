@@ -92,7 +92,7 @@ Five aspects of this formula deserve attention: (1) double withdrawal of abandon
 
 The *Dharmaguptaka Vinaya* (T1428, ch.1) gives a precise legal definition for the second pārājika. The six-condition analysis requires all six elements to concur:[^8]
 
-> "There are six types of not-giving that constitute pārājika: taking with one's own hand, taking under supervision, sending others to take, heavy objects, stealing-mind, lifting from the original place."[^9]
+> "There are six types of taking what is not given that constitute pārājika: taking with one's own hand, taking under supervision, sending others to take, heavy objects, stealing-mind, lifting from the original place."[^9]
 
 The six conjuncts structure is: **act of taking** (own hand / supervised / proxy) + **value** (≥ five māsakas) + **stealing-intention** (mens rea) + **displacement from the place** (completed act). Stealing-intention here is the mens rea ingredient bound to a specific overt taking—not a standalone "stealing-mind" offense.
 
@@ -157,7 +157,7 @@ Hanshan's *Tongyi* reads this in three layers of climax:[^23]
 
 The threefold "utmost" marks not-stealing→giving as a progressive cultivation path, not two separate matters.
 
-Jiehuan's *Yaojie* gives the ancestral phrase "the hardest to abandon, the most when abandoned":[^25]
+Jiehuan's *Yaojie* gives the ancestral phrase "nothing is harder to relinquish than one's own body; one who can relinquish what is hard to relinquish can surely abandon every other attachment":[^25]
 
 > "When the hardest thing to abandon is abandoned, the remaining attachment will certainly be let go."[^26]
 
@@ -175,7 +175,7 @@ Nāgārjuna's *Mahāprajñāpāramitā-śāstra* ch.12 gives two causal directio
 
 Giving is among wholesome dharmas; therefore: giving without precept is like flying without wings.[^32]
 
-The structural evidence of the *Yogācārabhūmi* is even more direct: the Dāna chapter (ch.39) immediately precedes the Śīla chapter (ch.40), two adjacent chapters.[^33] In the three-aggregate precept framework, the moral-precept (含不與取) is the precondition for the collecting-wholesome-dharmas precept (含布施). The Śīla chapter also rules: "If one knows the object is stolen property, refusing to accept it is **not a violation**."[^34]—a bodhisattva must not sit in stealing-karma (盜業) under the name of giving.
+The structural evidence of the *Yogācārabhūmi* is even more direct: the Dāna chapter (ch.39) immediately precedes the Śīla chapter (ch.40), two adjacent chapters.[^33] In the three-aggregate precept framework, the moral-precept (含不與取) is the precondition for the collecting-wholesome-dharmas precept (含布施). The Śīla chapter also rules: "If one knows the object is stolen property ... refusing to accept it is **not a violation**."[^34]—a bodhisattva must not sit in stealing-karma (盜業) under the name of giving.
 
 The *Upāsakaśīla Sūtra* (T1488 p1044b25) gives three purities for establishing giving:[^35]
 

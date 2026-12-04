@@ -246,7 +246,7 @@ Understanding this insight requires the two characters "明導" (guide). "明導
 
 The final argument comes from Kuiji's interpretation of "Avalokiteśvara bodhisattva." Avalokiteśva in the Heart Sūtra is not an ordinary bodhisattva--he is the display of the six pāramitās' accomplishment. Kuiji lists the ten autonomies gained through the six pāramitās:
 
-> "Third, wealth autonomy, able to manifest as beings wish, **gained through giving**. Fourth, karma autonomy... gained through morality. Fifth, birth autonomy... gained through patience. Sixth, understanding autonomy... gained through effort. Seventh, aspiration autonomy... gained through meditation. Eighth, power autonomy... gained through wisdom."[^11]
+> "Third, wealth autonomy, able to manifest as beings wish, **gained through giving**. Fourth, karma autonomy... Fifth, birth autonomy... gained through morality. Sixth, understanding autonomy... gained through patience. Seventh, aspiration autonomy... gained through effort. Eighth, power autonomy... gained through meditation. Ninth, knowledge autonomy... Tenth, dharma autonomy... gained through wisdom."[^11]
 
 The structure here is: each autonomy has a corresponding pāramitā. Wealth autonomy gained through giving--this means giving is not absent from the Heart Sūtra's realm of accomplishment, but present as **achieved presence**.
 
@@ -348,7 +348,7 @@ P17's question is: the Great Prajñāpāramitā (T0220), in six hundred volumes,
 
 [^2]: *Dirgha-āgama* vol. 9, "信財、戒財、慚財、愧財、聞財、施財、慧財，為七財." CBETA T0001, vol. 009.
 
-[^3]: *Madhya-āgama* vol. 21, "信財、戒財、慚財、愧財、聞財、施財，成就慧財者，比丘當知." CBETA T0026, vol. 021.
+[^3]: *Madhya-āgama* vol. 35, "信財、戒財、慚財、愧財、博聞財、施財，成就慧財者，比丘必勝，則法不衰." CBETA T0026, vol. 035.
 
 [^4]: *Chiliastikon* (六度集經) vol. 1, "何謂為六？一曰布施，二曰持戒，三曰忍辱，四曰精進，五曰禪定，六曰明度無極高行." CBETA T03n0152, vol. 01, T03 0001a10-0001a13. Chapter heading: "布施度無極章第一" (T03, 0001a06).
 

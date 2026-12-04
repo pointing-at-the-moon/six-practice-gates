@@ -301,7 +301,7 @@ Together, the three provide the complete support for P22's thesis:
 
 ### V.1 The Samantabhadra Chapter: Why Reverence Is First
 
-Among the ten great vows of the *Buddhāvataṃsaka-nāma-mahāvaipulya-sūtra* volume 40, "Chapter on the Contemplation and Practice of Bodhisattva Samantabhadra," the first vow is "reverence to all Buddhas," the second is "praise of the Tathāgatas," and the third is "extensive practice of offering."[^27] The sequence logic is exceptionally clear: **reverence precedes offering.**
+Among the ten great vows of the *Buddhāvataṃsaka-nāma-mahāvaipulya-sūtra* volume 40, "Chapter on the Practices and Vows of Samantabhadra," the first vow is "reverence to all Buddhas," the second is "praise of the Tathāgatas," and the third is "extensive practice of offering."[^27] The sequence logic is exceptionally clear: **reverence precedes offering.**
 
 The "body-speech-mind" three-karma formula of Samantabhadra's first vow:[^28]
 
@@ -343,7 +343,7 @@ But one must honestly mark: this alignment is P22's hermeneutic direction, not N
 
 Through four argumentative lines, this paper establishes Sadāparibhūta's bodily prostration as a typology of *prasāda-dāna*:
 
-First, the sūtra-text layer: the core passage of T0262 volume 6, Sadāparibhūta chapter — "he would prostrate to them and praise them, saying 'you all shall become Buddhas'" — Sadāparibhūta's practice is not reading sūtras, not asceticism, not debate, but **prostration**.
+First, the sūtra-text layer: the core passage of T0262 volume 6, Sadāparibhūta chapter — "he would prostrate to them and praise them, saying: 'I deeply revere you ... you are all practicing the bodhisattva path and shall become Buddhas'" — Sadāparibhūta's practice is not reading sūtras, not asceticism, not debate, but **prostration**.
 
 Second, the name-duality layer: Dharmarakṣa's passive ("always being despised") and Kumārajīva's active ("Never Disrespectful") — the dual meaning interpenetrates: what is received as "being despised" completes what is enacted as "never despising." The bodily dimension of Sadāparibhūta is a 406 CE hermeneutic contribution of Kumārajīva, not an unbroken Indian textual lineage.
 

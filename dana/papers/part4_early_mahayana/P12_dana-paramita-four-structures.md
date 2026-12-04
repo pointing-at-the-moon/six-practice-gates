@@ -38,7 +38,7 @@ license: "CC BY-NC-SA 4.0"
 
 ## Abstract （中文版）
 
-「渡河者未達而返，名為不到彼岸。」[^1] 《大智度論》卷十二以舍利弗六十劫行菩薩道、因乞者索眼而退轉小乘的故事，為「不到彼岸」繪製了一幅精準的肖像。當施者執著「我與、彼受、所施者財」，即便六十劫的極端身施，依然墮入魔境界。反之，「三種清淨，無此三礙」，即便一縷布、一碗飯的布施，也是檀波羅蜜。此區分不是功德多寡的量的差異，而是**施的本體論條件的質的轉換**——此即 P11 所確立的「般若條件」的具體展開。
+「譬如渡河未到而還，名為不到彼岸。」[^1] 《大智度論》卷十二以舍利弗六十劫行菩薩道、因乞者索眼而退轉小乘的故事，為「不到彼岸」繪製了一幅精準的肖像。當施者執著「我與、彼受、所施者財」，即便六十劫的極端身施，依然墮入魔境界。反之，「三種清淨，無此三礙」，即便一縷布、一碗飯的布施，也是檀波羅蜜。此區分不是功德多寡的量的差異，而是**施的本體論條件的質的轉換**——此即 P11 所確立的「般若條件」的具體展開。
 
 本文論證：T1509 檀波羅蜜章（卷十一至卷十二）是漢傳佛教第一個完整的施波羅蜜理論體系。它以卷十一的四章結構（檀波羅蜜義→讚檀波羅蜜義→檀相義→法施義）建立了從定義、功德、分類到定位的完整框架，並以卷十二「三事不可得」的完整歸謬論證確立了三輪體空的哲學基礎。T1509 的核心貢獻有三：（1）將 P11 確立的「般若條件」從抽象命題展開為具體的因明式論證（名相論→三有→分破空→觀空）；（2）將「有所得/無所得」從施擴展為六度的共通條件；（3）以「阿羅漢到彼岸（涅槃）≠ 菩薩到波羅蜜（一切物一切時一切種的無限條件）」的嚴格區分，破除了將 *pāramitā* 理解為道德完善的誤讀。dāna-pāramitā 在本卷的核心定義不是「更多的施」，而是「三輪體空的施」。
 
@@ -98,9 +98,9 @@ The most critical item here is "檀為涅槃之初緣" (giving is the initial co
 
 Fascicle 11, chapter 19 （檀相義） establishes a taxonomy of giving:
 
-> 「問曰：云何名檀？答曰：檀名布施。心相應善思故。」[^11]
+> 「問曰：云何名檀？答曰：檀名布施。心相應善思，是名為檀。」[^11]
 
-> "Q: What is called dāna? A: Dāna means giving. It is the wholesome thought associated with the mind." (translation mine)
+> "Q: What is called dāna? A: Dāna means giving. The wholesome thought associated with the mind — this is called dāna." (translation mine)
 
 T1509 first defines dāna as a psychological event (wholesome thought associated with the mind), not merely an external act. It then describes the worldly conditions of dāna with "three matters converging": "having faith, having a field of merit, having wealth — when these three matters converge, the dharma of relinquishing arises in the mind and can destroy stinginess."[^12]
 
@@ -220,7 +220,7 @@ T1509 explicitly deconstructs this misreading. **The arhat does reach the other 
 
 "The other shore" (pāra) has three definitional levels in T1509:[^35] (1) crossing the river to the other shore (metaphor); (2) the task accomplished (conventional meaning); (3) this shore = stinginess, the river = dāna, the other shore = buddhahood (doctrinal meaning).[^34] The third level is the most crucial: the other shore is not the opposite shore (a separate place from this shore) but **the capacity to cross the river itself**. Stinginess is the this shore (riverbank), giving is the river (the crossing), buddhahood is the other shore (the destination). The three are not three separate places but three phases of one crossing event.
 
-The implication for the Western reader is profound: *dāna-pāramitā* is not "perfect giving" but **"giving that makes giving an infinite condition"** — everything (inner and outer), all times (uninterrupted), all ways (all methods).[^36] The primary meaning of "pāramitā" is "the tool for crossing the river" (栰),[^37] not "moral perfection on the other shore of the river."
+The implication for the Western reader is profound: *dāna-pāramitā* is not "perfect giving" but **"giving that makes giving an infinite condition"** — everything (inner and outer), all times (uninterrupted), all ways (all methods).[^36] In this treatise "pāramitā" is glossed as "crossing the river of giving and reaching the other shore" (the same fascicle's poisonous-snakes parable separately likens the raft, 栰, to the noble eightfold path),[^37] not "moral perfection on the other shore of the river."
 
 ---
 
@@ -258,7 +258,7 @@ The root of the difference lies in methodology: the Pāli tradition's handling o
 
 **❌ Misreading:** Pāramitā is "moral perfection"; dāna-pāramitā is "perfect giving."
 
-**Correction:** T1509 explicitly distinguishes arhat reaching the other shore (nirvāṇa) from bodhisattva reaching pāramitā (infinite condition).[^44] The primary meaning of pāramitā is "the tool for crossing the river" (栰),[^45] and its core meaning is "everything, at all times, in all ways" — the infinite condition — not a moral standard. Western readers should understand *pāramitā* as "infinite condition" rather than "perfection."[^46]
+**Correction:** T1509 explicitly distinguishes arhat reaching the other shore (nirvāṇa) from bodhisattva reaching pāramitā (infinite condition).[^44] In this treatise pāramitā is glossed as "crossing the river of giving and reaching the other shore" (the same fascicle's poisonous-snakes parable separately likens the raft, 栰, to the noble eightfold path),[^45] and its core meaning is "everything, at all times, in all ways" — the infinite condition — not a moral standard. Western readers should understand *pāramitā* as "infinite condition" rather than "perfection."[^46]
 
 ### ❌ Misreading 3: The Śāriputra-turned-back story is a historical fact.
 
@@ -360,7 +360,7 @@ T1509 consistently uses "檀" rather than "施" throughout. This is Kumārajīva
 
 [^36]: Everything (inner and outer), all times (without exception), all ways (all methods).
 
-[^37]: T1509 vol 12: "栰是八正道" — the tool for crossing the river is the noble eightfold path.
+[^37]: T1509 vol 12: "「波羅蜜」，是名渡布施河得到彼岸" (p. 0145a16–17); in the same fascicle's poisonous-snakes parable, "栰是八正道" (p. 0145b24) — the raft stands for the noble eightfold path and is not a gloss on the word pāramitā.
 
 [^38]: Jan Nattier, on the textual stratification of T1509.
 
@@ -376,7 +376,7 @@ T1509 consistently uses "檀" rather than "施" throughout. This is Kumārajīva
 
 [^44]: T1509 vol 12.
 
-[^45]: T1509 vol 12: "栰是八正道" — the tool for crossing the river.
+[^45]: T1509 vol 12: "「波羅蜜」，是名渡布施河得到彼岸" (p. 0145a16–17); in the same fascicle's poisonous-snakes parable, "栰是八正道" (p. 0145b24).
 
 [^46]: English rendering should use "pāramitā (the condition of infinity)" rather than "perfection."
 
