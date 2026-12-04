@@ -121,7 +121,7 @@ Extending the comparison sample to six witnesses — the Pāli of the Theravāda
 | Recension | Principal text | Placement of the eight *garudhammas* | Textual form |
 |---|---|---|---|
 | Theravāda | Pāli *Cullavagga* X | *Bhikkhunī-khandhaka* opening consolidated block | Consolidated; Mahāprajāpatī's ordination narrative as frame |
-| Mahīśāsaka | T1421 fascicle 29 | "Section Five, Eight Rules for Bhikṣuṇīs" consolidated block | Consolidated; Gotamī ordination narrative as frame; eight non-transgressible rules in a continuous block |
+| Mahīśāsaka | T1421 fascicle 29 | "Fifth Division, Part 8: Bhikṣuṇī-dharma" consolidated block | Consolidated; Gotamī ordination narrative as frame; eight non-transgressible rules in a continuous block |
 | Mahāsāṅghika | T1425 fascicles 30 & 32 | Fascicle 30 *Bhikṣuṇī-dharma* opening (line 359 onward) | Strongest consolidated form; each rule with its own "transgression-of-*gurudharma*" gloss; sealed with "the Nth *gurudharma* ends" |
 | Sarvāstivāda | T1435 fascicles 42–47 | Within the *Bhikṣuṇī-vinaya* section; fascicle 47 separates an independent *garudharma* chapter (line 523) | Double consolidated (within section + standalone chapter); embedded in fortnightly-instruction (*ardhamāsa-uddesa*) frame, not ordination-narrative frame |
 | Dharmaguptaka | T1428 fascicle 48 | *Bhikṣuṇī-khandhaka* consolidated block | Consolidated; uniform closure formula per rule; five-hundred-year prediction as block-end seal |

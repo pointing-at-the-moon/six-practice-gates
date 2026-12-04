@@ -88,7 +88,7 @@ A second important Chinese-axis structure is the threefold *sīla* (*cūḷa-sī
 
 The framing turn comes at the end of the *Brahmajāla* parallel, T0001 fascicle 14:
 
-> These are but small comportment-ethical observances… There are further dhammas, deep, profound, and subtly luminous, which the Tathāgata knows directly and teaches to others.
+> These are but minor matters of keeping the precepts, by which the unlearned worldling praises the Buddha… There are further dhammas, deep, subtle, a great light of dharma, by which only the noble disciples can praise the Tathāgata.
 
 This sentence is structurally decisive. It does not say that the precepts are unimportant; it says they are the *ground floor*. *Sīla*, in this canonical positioning, is neither the heart of the dharma nor a secondary moralism: it is the floor on which everything else stands. Reading *sīla* as "minor morality" misses the precision of the positioning entirely.
 

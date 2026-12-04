@@ -254,7 +254,7 @@ The third stage is the counterpart sign (*paṭibhāga-nimitta*). The internal i
 
 A philological witness to the partition's structural status comes from a divergence between the *Saṃyukta-āgama* and the *Saṃyutta Nikāya* at corresponding loci on the analysis of the concentration-faculty. In Guṇabhadra's *Saṃyukta-āgama*, sūtra 647 of fascicle 26, the concentration-faculty is defined experientially:
 
-> 「何等為定根？若聖弟子離欲、惡不善法⋯⋯具足第四禪⋯⋯是名定根。」 ("What is the concentration-faculty? When a noble disciple, separated from sense-desire and unwholesome states … attains and dwells in the fourth *jhāna* … this is called the concentration-faculty.")[^15]
+> 「何等為定根？若比丘離欲惡不善法，有覺有觀，離生喜樂，乃至第四禪具足住，是名定根。」 ("What is the concentration-faculty? When a bhikṣu, separated from sense-desire and evil unwholesome states, with initial and sustained thought, with rapture and happiness born of seclusion, and so on up to dwelling in the full attainment of the fourth *jhāna* — this is called the concentration-faculty.")[^15]
 
 The Pāli parallel, SN 48.10 of the *Indriya-saṃyutta*, defines the same faculty by an abstract mental-factor term: *cittass'ekaggatā* — mental one-pointedness. The two canonical formulations witness the same underlying doctrinal content under structurally different framings: the Sarvāstivāda transmission preserves the experiential definition (the four *jhānas* as accomplished states), reserving abstract mental-factor analysis for the commentarial layer; the Theravāda transmission carries the abstract-factor analysis into the sutta layer itself, defining the faculty by its constituent mental factor rather than by its experiential expression.
 
