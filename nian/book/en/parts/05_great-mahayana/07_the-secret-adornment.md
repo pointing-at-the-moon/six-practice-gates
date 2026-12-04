@@ -8,7 +8,7 @@ The *Sūtra of the Secret Adornment* — the *Ghanavyūha-sūtra* — takes up e
 
 There is a line in the *Secret Adornment Sūtra* that settles, with one stroke of the hammer, the relation between the *tathāgatagarbha* and the *ālaya* (the storehouse consciousness):
 
-> The Buddha declares the *tathāgatagarbha* and thereby sets it forth as the *ālaya*; as gold and its ring, they unfold without difference.
+> The Buddha declares the *tathāgatagarbha* and thereby sets it forth as the *ālaya* … as gold and its ring, they unfold without difference.
 
 What is the relation between the *tathāgatagarbha* and the *ālaya*? The relation between gold and a gold ring.
 
