@@ -132,7 +132,7 @@ Mañjuśrī presides over wisdom; Samantabhadra over practice. Sudhana begins wi
 
 The eighty-fascicle recension's closing of the chapter, after Samantabhadra's display of countless wonders, opens onto the gestalt phrase *the ocean of Samantabhadra's practice-vows*. The sūtra further declares:
 
-> "At every buddha's seat there is a Samantabhadra seated upon a lion's throne of jeweled lotus-treasure, with hosts of bodhisattvas each upon their own seat."[^8]
+> "[Sudhana] then saw Samantabhadra Bodhisattva, in the assembly before the Tathāgata, seated upon a jewel-lotus lion throne, surrounded by the host of bodhisattvas … at each and every buddha's place Samantabhadra Bodhisattva, seated upon a jewel-lotus lion throne, displays his spiritual powers in just the same way."[^8]
 
 At every buddha's seat there is a Samantabhadra — already, at the textual surface of T0279, the suggestion of an interpenetrative imagery that the later Huayan school would name *the mutual non-obstruction of phenomenon and phenomenon*. (A sustained caution on this point follows in §V; the technical apparatus of *fourfold dharma-realm* and *ten profound gates* is the schematic crystallization of Fazang and Chengguan, not the sūtra's own surface theology.)
 

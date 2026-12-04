@@ -339,7 +339,7 @@ The eight sūtras each enter distinctively — neither a single-line derivation 
 
 [^19]: Representative works of the late-Ming *Śūraṅgama* trio: (1) Lianchi Zhuhong's *Śūraṅgama* readings rest primarily on the extensions of his "holding" gloss in X0424 *Commentary and Notes on the Amitābha Sūtra*, with further *Śūraṅgama*-related pieces scattered through *Yunqi Collected Dharma*; (2) Jiaoguang Zhenjian's *Commentary on the Straight Vein of the Śūraṅgama*, X0275 (1594–1596), is the most comprehensive late-Ming *Śūraṅgama* commentary; (3) Ouyi Zhixu's *Lines and Verses of the Śūraṅgama* and its *Profound Meaning*, completed in 1651, included in *Complete Works of Master Ouyi*. Three-party comparisons can be found in the *Śūraṅgama* lectures of Republican-era masters including Zhanshan Tanxu, Taixu, and Xuming.
 
-[^20]: See Shi Huijing, P11 "Holding the Name," §2.4 (Lianchi's gloss of "holding"); and X0424 Fascicle 3, "*zhí*: with resolute courage, not to be shaken; *chí*: in abiding fidelity, not to be forgotten."
+[^20]: See Shi Huijing, P11 "Holding the Name," §2.4 (Lianchi's gloss of "holding"); and X0424 Fascicle 3, "*zhí*: … with resolute courage, not to be shaken; *chí*: … in abiding fidelity, not to be forgotten."
 
 [^21]: See §2.3 above, "faculty-gathering recollection vs. recollection by the discriminative mind-consciousness" distinction; X0275 Fascicle Five, gloss on "I, in my causal stage, by the mind of buddha-recollection, entered the tolerance of non-arising."
 

@@ -156,7 +156,7 @@ The plausible inference is this: *dào* was a term already familiar to the Chine
 
 ### 3.2 The *Sūtra in Forty-Two Sections* on the Third Track of P04's *Upacāra* Platform: The Register Judgment
 
-P04 §3.2 judged the meditative depth of *anussati*-type practices to be "the *upacāra* platform of objects-with-specific-character"—a technical boundary that Buddhaghosa draws at the end of *Visuddhimagga* VII on two grounds: "the depth of the Buddha's qualities" and "the mind's dispersal among the variety of recollected virtues." This section extends that technical coordinate back to the earliest Chinese reception: T0784 sits not merely within the *upacāra* platform but, to be precise, at a register **one discursive layer earlier than even *upacāra***—it simply does not inhabit the discourse of "concentration."
+P04 §3.2 judged the meditative depth of *anussati*-type practices to be "the *upacāra* platform of objects-with-specific-character"—a technical boundary that Buddhaghosa draws at the end of *Visuddhimagga* VII on two grounds: "the profundity of the Buddha's qualities" and "the mind's inclining toward the recollection of qualities of many kinds." This section extends that technical coordinate back to the earliest Chinese reception: T0784 sits not merely within the *upacāra* platform but, to be precise, at a register **one discursive layer earlier than even *upacāra***—it simply does not inhabit the discourse of "concentration."
 
 **The first piece of register evidence**: In the full text of T0784, the terms *chándìng* 禪定, *sānmèi* 三昧, *zhèngdìng* 正定, *chánnà* 禪那, and *dìng* 定 (in the technical meditative sense) occur zero times.
 

@@ -98,7 +98,7 @@ After the naming, the Buddha sets out the preliminary threshold for entering the
 
 > "If a good son or good daughter wishes to enter one-practice samādhi, they ought first to hear the *prajñāpāramitā* and to practice as it teaches; only then can they enter one-practice samādhi. Like the conditioning of the *dharmadhātu* itself — non-retrogressive, non-deteriorating, inconceivable, unobstructed, signless" (translation mine).[^3]
 
-Three preliminaries: hearing prajñā; practicing as taught; non-retrogressive non-deteriorating *dharmadhātu*-conditioning. The scripture adds two further discriminations: "Those who do not faithfully receive the true Dharma, and those unable to clear severe karmic obstructions, cannot enter."[^4] T0232's original preliminary requirements come to just these five — all at the **cognitive/doctrinal** level, touching neither the three-minds-aspiration, nor the precept-system, nor the confession-preliminaries characteristic of later Pure Land systems. This point will bear structural significance in §2.3.
+Three preliminaries: hearing prajñā; practicing as taught; non-retrogressive non-deteriorating *dharmadhātu*-conditioning. The scripture adds two further discriminations: "Excepted are those who slander the true Dharma and do not believe, and those obstructed by evil karma and grave offenses: these cannot enter."[^4] T0232's original preliminary requirements come to just these five — all at the **cognitive/doctrinal** level, touching neither the three-minds-aspiration, nor the precept-system, nor the confession-preliminaries characteristic of later Pure Land systems. This point will bear structural significance in §2.3.
 
 After setting out the threshold, the Buddha sets out the method:
 

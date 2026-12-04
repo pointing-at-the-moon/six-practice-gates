@@ -348,7 +348,7 @@ Searle extended Austin's framework by identifying the **four conditions** an ill
 
 **What is the sincerity condition of *chēng*?**
 
-Shandao answers clearly: *zhìxīn* 至心, *sincere mind* (here also *zhìchéng xīn* 至誠心, "the most-sincere mind," in the three-mind system of T1753 whose full doctrinal articulation is reserved for P22): "where the sincere mind is absent, the practice done is not true; where it is not true, in the end there is no real content."[^13]
+Shandao answers clearly: *zhìxīn* 至心, *sincere mind* (here also *zhìchéng xīn* 至誠心, "the most-sincere mind," in the three-mind system of T1753 whose full doctrinal articulation is reserved for P22): "the understanding and practice that all sentient beings cultivate through body, speech, and mind must be done within a true and real mind; one must not outwardly display the marks of the worthy, the good, and the diligent while inwardly harbouring falsity."[^13]
 
 T0365's lowest-grade lower-birth gives the same condition in the passage itself: "with *sincere mind*, letting the voice not be broken, completing ten recollections, call 'Namo Amitābha Buddha.'" *Sincere mind* qualifies the calling. Calling without sincere mind is defective.
 
@@ -435,7 +435,7 @@ This warning continues the Kripke-Lewis dialogue structure of P07 §IV and the T
 
 [^12]: J. L. Austin, *How to Do Things with Words* (Oxford: Oxford University Press, 1962); John R. Searle, *Speech Acts: An Essay in the Philosophy of Language* (Cambridge: Cambridge University Press, 1969). Austin's locutionary / illocutionary / perlocutionary triad is the foundational framework of speech-act theory; Searle's four-condition systematization (propositional content / preparatory / sincerity / essential) further articulates illocutionary acts. Searle's later work, *The Construction of Social Reality* (New York: Free Press, 1995), develops the social-convention grounding of institutional facts; §IV.3 above argues that directly mapping this framework onto *chēng* would lose the vow-ontological grounding of the Chinese Pure Land tradition.
 
-[^13]: T1753, fascicle 4, *Sànshàn yì*, within the explication of *zhìchéng xīn* 至誠心 ("the most-sincere mind")—the first of Shandao's three minds (sincerity, depth, transferring-vow-making). The canonical articulation, "where the sincere mind is absent, the practice done is not true; where it is not true, in the end there is no real content," grounds the sincerity condition of *chēng*. Scope-guard: the full doctrinal articulation of the three minds is the material of P22; here only the sincerity-condition extract is used as textual basis for §4.2's speech-act-theory dialogue.
+[^13]: T1753, fascicle 4, *Sànshàn yì*, within the explication of *zhìchéng xīn* 至誠心 ("the most-sincere mind")—the first of Shandao's three minds (sincerity, depth, transferring-vow-making). The canonical articulation, "the understanding and practice that all sentient beings cultivate through body, speech, and mind must be done within a true and real mind; one must not outwardly display the marks of the worthy, the good, and the diligent while inwardly harbouring falsity," grounds the sincerity condition of *chēng*. Scope-guard: the full doctrinal articulation of the three minds is the material of P22; here only the sincerity-condition extract is used as textual basis for §4.2's speech-act-theory dialogue.
 
 ---
 

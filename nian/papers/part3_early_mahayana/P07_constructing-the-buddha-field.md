@@ -166,7 +166,7 @@ As §2.1 showed, T0418 already carries three destination-grammar elements:
 2. **The bodhisattva's explicit question about the access-method** ("What Dharma must I hold in order to be born in Amitābha's buddha-field?");
 3. **The cultivation-to-field causal chain** ("Adorning the buddha-lands, through keeping the precepts purely").
 
-Taken together, the buddha-field in T0418 is already an object into which one can be "born" (*shēng* 生), toward which one can "go" (*wǎng* 往), and which can be reached by "holding certain Dharmas" (*chí hé děng fǎ* 持何等法). This is not the embryo of a cosmology; it is the *doctrinal grammatical skeleton* of a cosmology.
+Taken together, the buddha-field in T0418 is already an object into which one can be "born" (*shēng* 生), toward which one can "go" (*wǎng* 往), and of which one can ask "what Dharma should one hold" (*chí hé děng fǎ* 持何等法) to be born there. This is not the embryo of a cosmology; it is the *doctrinal grammatical skeleton* of a cosmology.
 
 But T0418's opening has one structural deficiency: **it lacks a comparative dimension**. Sukhāvatī, as named in T0418, is a given existent—Amitābha is already teaching inside it, and the practitioner's task is to see him through *pratyutpanna-samādhi*. Where Sukhāvatī's features come from, why they are these features rather than others, why Amitābha is called Amitābha, and what the other buddha-fields in the ten directions are related to this one—these questions T0418 neither asks nor answers. It opens the door but does not supply a floor plan for the space behind it.
 
