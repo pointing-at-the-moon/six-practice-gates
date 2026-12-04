@@ -287,7 +287,7 @@ Three correctives run through the paper:
 
 [^3]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle eighty, *Taishō* vol. 10, No. T0279, p.0442b22–25. This verse-line is the actual sealing of the eighty-fascicle text; its doctrinal unfolding falls within the territory of P27, and is cross-referenced here only to confirm the structural fact of how the eighty-fascicle text closes.
 
-[^4]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle twenty-eight, "Ten Dedications" chapter, *Taishō* vol. 10, No. T0279, p.0149a.
+[^4]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle twenty-eight, "Ten Dedications" chapter, *Taishō* vol. 10, No. T0279, p.0154b20–23.
 
 [^5]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle thirty-three, "Ten Dedications" chapter, *Taishō* vol. 10, No. T0279, p.0177a. The three verbal forms — "dwelling-in-, equal-to-, pervading-the-dharma-realm" — constitute the sūtra's own internal declarative anchor for the "giving → dharma-realm" structure.
 
@@ -295,7 +295,7 @@ Three correctives run through the paper:
 
 [^7]: Chengguan, *Huayan fajie xuanjing*, fascicle two, "Contemplation of Pervasion-and-Containment, the Ten Gates," *Taishō* vol. 45, No. T1883.
 
-[^8]: Fazang, *Huayan yicheng jiaoyi fenqi zhang* (*Wujiao zhang*), *Taishō* vol. 45, No. T1866, p.0508c27. This is Fazang's own closing verse appended after the perfect mutual permeation of the six characteristics and mutual non-obstruction between event and event; it is his self-imposed anti-mystical limit.
+[^8]: Fazang, *Huayan yicheng jiaoyi fenqi zhang* (*Wujiao zhang*), *Taishō* vol. 45, No. T1866, p.0509a02–03. This is Fazang's own closing verse appended after the perfect mutual permeation of the six characteristics and mutual non-obstruction between event and event; it is his self-imposed anti-mystical limit.
 
 [^9]: Fazang, *Wujiao zhang*, fascicle four, the older ten profound gates, *Taishō* vol. 45, No. T1866. Note: Fazang also produced a revised ten profound gates in *Tanxuan ji* (T1733), with a different ordering; this paper uses the older ten profound gates and does not conflate the two enumerations.
 
@@ -303,7 +303,7 @@ Three correctives run through the paper:
 
 [^11]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle sixteen, *Taishō* vol. 10, No. T0279, p.0085a27. Note: this passage's "one IS many, many IS one" sits within the framework of the bodhisattva's items of cultivation, not yet as a metaphysical system.
 
-[^12]: Fazang, *Wujiao zhang*, *Taishō* vol. 45, No. T1866, p.0503a20 and p.0503b29. Fazang's "what is called the 'one' is not a self-natured one, but is constituted dependently" is the load-bearing safeguard against substantialist misreading.
+[^12]: Fazang, *Wujiao zhang*, *Taishō* vol. 45, No. T1866, p.0503a20 and p.0503c06–07. Fazang's "what is called the 'one' is not a self-natured one, but is constituted dependently" is the load-bearing safeguard against substantialist misreading.
 
 [^13]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle eighty, "Entry into the Dharma-Realm" chapter, the Samantabhadra autobiographical-disclosure segment, *Taishō* vol. 10, No. T0279, p.0441b15–29.
 

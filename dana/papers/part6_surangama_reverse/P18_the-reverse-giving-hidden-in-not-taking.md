@@ -325,7 +325,7 @@ The thread from precept-body flowing to giving-body is planted in Mañjuśrī's 
 
 [^33]: *Yogācārabhūmi* T1579 bodhisattvabhūmi Dāna chapter (ch.39) → Śīla chapter (ch.40) adjacent.
 
-[^34]: *Yogācārabhūmi*, ch.40, T30n1579, p516c10.
+[^34]: *Yogācārabhūmi*, fasc. 41, T30n1579, p516c09–12.
 
 [^35]: *Upāsakaśīla Sūtra* T1488 p1044b25–c05 three purities.
 

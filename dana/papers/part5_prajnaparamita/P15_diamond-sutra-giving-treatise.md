@@ -117,7 +117,7 @@ The third layer is the immeasurability of merit -- illustrated with the metaphor
 Later in the text, another contrasting pair further clarifies the superiority of non-abiding giving:
 
 > "Subhūti! If a bodhisattva's mind abides in dharmas while practicing giving, it is like a person entering darkness and seeing nothing; if a bodhisattva's mind does not abide in dharmas while practicing giving, it is like a person with eyes, illuminated by the sun's light, seeing all manner of colors."
-> -- T0235, CBETA T08n0235 0750c01–c02[^3]
+> -- T0235, CBETA T08n0235 0750b29–c03[^3]
 
 This pair of metaphors has two subtleties.
 
@@ -396,7 +396,7 @@ T0235 closes with "not grasping marks, thus and so immovable" -- this is the con
 
 [^2]: *Mahāprajñāpāramitā-sūtra* (First Assembly, fascicle 75), translated in the Tang period by Xuanzang, *Taishō Tripiṭaka* Vol. 5, No. 0220; CBETA T05n0220a, T05p0424c16–19 (the "when a bodhisattva-mahāsattva practices giving, the three spheres are pure" supramundane-dāna passage). The letter *a* belongs to the CBETA shard identifier; it is not a suffix to Taishō no. 220.
 
-[^3]: *Vajracchedikā-prajñāpāramitā-sūtra*, T0235, CBETA T08n0235 0750c01–c02. The metaphor of abiding-giving as entering darkness vs. non-abiding-giving as illuminated by the sun.
+[^3]: *Vajracchedikā-prajñāpāramitā-sūtra*, T0235, CBETA T08n0235 0750b29–c03. The metaphor of abiding-giving as entering darkness vs. non-abiding-giving as illuminated by the sun.
 
 [^4]: *Vajracchedikā-prajñāpāramitā-sūtra*, T0235, CBETA T08n0235 0749b18–b21. "This merit is not, in its nature, merit" is a truncated is-not triad (missing the third step "is named"). Textual criticism: the base text reads "復福," emended by CBETA to "福德" based on the Lizhou edition.
 

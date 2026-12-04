@@ -308,7 +308,7 @@ This paper hands off to P14: how does T1604's "three-wheel purification" further
 
 [^12]: T1604 vol 8: 「散亂著者，散亂有二種：一下意散亂，求小乘故；二分別散亂，分別三輪故。」
 
-[^13]: T1604 vol 8: 「三輪清淨，此清淨由無分別智為方便故。」
+[^13]: T1604 vol 7: 「三輪清淨，此清淨由無分別智為方便故。」
 
 [^14]: T1509 fascicle 12; repeats the citation at [^5].
 

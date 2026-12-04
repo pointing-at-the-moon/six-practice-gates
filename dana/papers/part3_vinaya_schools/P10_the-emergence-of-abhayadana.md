@@ -137,7 +137,7 @@ The absence in this passage is decisive: **there is no *abhayadāna* category**.
 
 T0152 *Liù dù jí jīng* 《六度集經》 (translated by Kāng Sēnghuì 康僧會, Wu dynasty, ca. 251 CE) offers the most precise specimen of "substance complete, name absent." This corpus is the earliest Chinese anthology of jātaka-tales (*bĕnshēng* 本生), collecting dozens of narratives in which kings sacrifice their lives to save others, deer-kings take the place of the condemned, bodhisattvas give away their bodies, and so on. The narrative substance of *abhayadāna* is here **abundant**. Yet across all eight fascicles, the character-strings *wúwèi-shī* 無畏施 and *shī-wúwèi* 施無畏 never appear: zero hits. All these narratives are classified under the single category *bùshī dù wújí zhāng* 〈布施度無極章〉 ("The Chapter on the Perfection of Giving without Limit").[^21] This precise misalignment between the fullness of the narrative and the nothingness of the category-name is the most exact philological surface of the paper's thesis.
 
-The broader negative evidence across the Āgama corpus reinforces the point: across the complete four-Āgama collection (T0001 *Dīrgha*, T0026 *Madhyama*, T0099 *Saṃyukta*, T0125 *Ekottara*, T0100 the second *Saṃyukta* recension) — more than a hundred and fifty fascicles in total — the classificatory term *abhayadāna* yields zero hits. The closest single approximation is T0099 *juan* 40 sūtra 1108 (SĀ 1108), in a passage involving the *asura* king Vepacitti: "The sages have come here to ask the gift of fearlessness; if you can give them fearlessness, you will grant the munificent teaching of the sage."[^22] But the phrase *shī wúwèi* 施無畏 here is a verb-object construction (*abhayaṃ dadāti* — "gives fearlessness"), situated in a verse-narrative rather than a doctrinal classification; the donor is the *asura* king (being supplicated) and the recipient is the sages (supplicants) — this is not the nominal taxonomic category *abhayadāna*, but rather a colloquial reflection of the ancient Indian royal idiom of "the king's granting of *abhaya*." The singleton location of this instance is itself evidence that *lexicalization* of the term *abhayadāna* has not yet been completed at the Āgama stratum.
+The broader negative evidence across the Āgama corpus reinforces the point: across the complete four-Āgama collection (T0001 *Dīrgha*, T0026 *Madhyama*, T0099 *Saṃyukta*, T0125 *Ekottara*, T0100 the second *Saṃyukta* recension) — more than a hundred and fifty fascicles in total — the classificatory term *abhayadāna* yields zero hits. The closest single approximation is T0099 *juan* 40 sūtra 1115 (SĀ 1115), in a passage involving the *asura* king Vepacitti: "The sages have come here to ask the gift of fearlessness; if you can give them fearlessness, you will grant the munificent teaching of the sage."[^22] But the phrase *shī wúwèi* 施無畏 here is a verb-object construction (*abhayaṃ dadāti* — "gives fearlessness"), situated in a verse-narrative rather than a doctrinal classification; the donor is the *asura* king (being supplicated) and the recipient is the sages (supplicants) — this is not the nominal taxonomic category *abhayadāna*, but rather a colloquial reflection of the ancient Indian royal idiom of "the king's granting of *abhaya*." The singleton location of this instance is itself evidence that *lexicalization* of the term *abhayadāna* has not yet been completed at the Āgama stratum.
 
 ### 2.5 The Dual-Track Crystallization Moment
 
@@ -301,17 +301,17 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 [^18]: *Shísòng lǜ*, *juan* 11, Taishō vol. 23, no. 1435, p. 77a–b (the Chanda passage); *Mūlasarvāstivāda-vinaya*, *juan* 30, Taishō vol. 23, no. 1442, p. 784a–b (the Chandaka passage). The preservation of the same jātaka-protagonist in two sectarian *vinaya* transmissions is a rare piece of cross-school philological evidence.
 
-[^19]: *Shísòng lǜ*, *juan* 44, *Bhikkhunī-vastu*, Taishō vol. 23, no. 1435, p. 316b; the **sole** passage in the main body of any of the five Chinese *vinaya*s that directly enumerates *wúwèi-shī* 無畏施 as a category-term, in the context of jātaka-narrative conventional coordinate-listing, not as a rule-body term.
+[^19]: *Shísòng lǜ*, *juan* 44, *Bhikkhunī-vastu*, Taishō vol. 23, no. 1435, p. 318c29–319a01; the **sole** passage in the main body of any of the five Chinese *vinaya*s that directly enumerates *wúwèi-shī* 無畏施 as a category-term, in the context of jātaka-narrative conventional coordinate-listing, not as a rule-body term.
 
 [^20]: *Zhōng āhán jīng* 《中阿含經》, *juan* 47, *Gautamī-sūtra* (MĀ 180), translated by Gautama Saṅghadeva, Eastern Jin, Taishō vol. 1, no. 26, p. 721c–722b; Chinese parallel to MN 142 *Dakkhiṇāvibhaṅgasutta*, PTS MN iii 253.
 
 [^21]: *Liù dù jí jīng* 《六度集經》, translated by Kāng Sēnghuì, Wu, Taishō vol. 3, no. 152. Across all eight fascicles, the strings *wúwèi-shī* 無畏施 and *shī-wúwèi* 施無畏 yield zero hits; all the giving-narratives are categorized under the single chapter 〈布施度無極章〉. This "substance-full, name-absent" misalignment is the paper's most precise philological surface.
 
-[^22]: *Zá āhán jīng* 《雜阿含經》, *juan* 40, sūtra 1108, Taishō vol. 2, no. 99, p. 291c; corresponds to SN 11.9 *Isayo Araññakā*. The alternate recension T0100 *juan* 3 also preserves the same verse (Taishō vol. 2, no. 100, p. 382c).
+[^22]: *Zá āhán jīng* 《雜阿含經》, *juan* 40, sūtra 1115, Taishō vol. 2, no. 99, p. 294c19 (verse at 295a22); corresponds to SN 11.9 *Isayo Araññakā*. The alternate recension T0100 *juan* 3 also preserves the same verse (Taishō vol. 2, no. 100, p. 382c).
 
 [^23]: *Dà zhìdù lùn*, *juan* 14, Taishō vol. 25, no. 1509, p. 163b04–14. The first systematic appearance of the three-gift triad in the Chinese commentarial tradition; its placement in the *śīla-pāramitā* chapter rather than the *dāna-pāramitā* chapter is the core philological anchor for §3.3.
 
-[^24]: *Dà zhìdù lùn*, *juan* 11 〈釋初品中檀波羅蜜〉 and *juan* 12 continuing, Taishō vol. 25, no. 1509, p. 141c–142a; the body of the *dāna-pāramitā* chapter operates on the two-gift schema (material + Dharma), with the Nikāya inheritance "among the two gifts, the gift of Dharma is superior."
+[^24]: *Dà zhìdù lùn*, *juan* 11 〈釋初品中檀波羅蜜〉 and *juan* 12 continuing, Taishō vol. 25, no. 1509, p. 144c09; the body of the *dāna-pāramitā* chapter operates on the two-gift schema (material + Dharma), with the Nikāya inheritance "among the two gifts, the gift of Dharma is superior."
 
 [^25]: *Yōupósāi jiè jīng* 《優婆塞戒經》, *juan* 4, Chapter 19 〈雜品〉, translated by Dharmakṣema, Northern Liang, Taishō vol. 24, no. 1488, p. 1054b28–c14. The ordering is Dharma → fearlessness → material, differing from T1509's material → Dharma → fearlessness; its gloss of *abhayadāna* externalizes (worldly rescue from terrors) rather than internalizes (precept-derived non-harming, T1509's gloss). This independent difference indicates dual-track crystallization, not single-source translation.
 
@@ -321,11 +321,11 @@ If *abhayadāna* is the third slot of the triad, how is the triad restructured b
 
 [^28]: 〈布施度無極章〉 is the first chapter of the entire eight-fascicle *Liù dù jí jīng* corpus; all giving-narratives (including gifts of life, gifts of rescue from danger, gifts of wife and children, etc.) are gathered into this one chapter, without sub-classification.
 
-[^29]: *Dà zhìdù lùn*, *juan* 11, Taishō vol. 25, no. 1509, p. 141c05–142a12. The Buddha-saying here cited is the Nikāya register preserved in AN 9.20 *Velāmasutta*'s ascending-series passage.
+[^29]: *Dà zhìdù lùn*, *juan* 11, Taishō vol. 25, no. 1509, p. 144c09. The Buddha-saying here cited is the Nikāya register preserved in AN 9.20 *Velāmasutta*'s ascending-series passage.
 
 [^30]: *Dà zhìdù lùn*, *juan* 81, "Mutual Inclusion of the Six Pāramitās" 〈釋六度相攝品〉, Taishō vol. 25, no. 1509, p. 632c06–08. The triad here is retroactively absorbed into the definition of *dāna-pāramitā*; this marks the end-point of T1509's own internal developmental arc.
 
-[^31]: *Zá āhán jīng*, *juan* 31, sūtra 874, Taishō vol. 2, no. 99, p. 219c; the recitational appendix here sets "the five precepts" and "faith, precept, giving, hearing, and wisdom" as two *parallel* schemas — a Sarvāstivāda-Chinese editorial trace of "precept is not a kind of giving."
+[^31]: *Zá āhán jīng*, *juan* 31, sūtra 874, Taishō vol. 2, no. 99, p. 220c19 (quotation at 221a08); the recitational appendix here sets "the five precepts" and "faith, precept, giving, hearing, and wisdom" as two *parallel* schemas — a Sarvāstivāda-Chinese editorial trace of "precept is not a kind of giving."
 
 [^32]: Saul Kripke, *Wittgenstein on Rules and Private Language* (Cambridge, MA: Harvard University Press, 1982); the opposing reading is G. P. Baker and P. M. S. Hacker, *Wittgenstein: Rules, Grammar, and Necessity* (Oxford: Blackwell, 1985). The paper does not enter this dispute and takes up only the generic structural analogy of "practice preceding articulation."
 
@@ -390,7 +390,7 @@ Wittgenstein, Ludwig. *Philosophische Untersuchungen / Philosophical Investigati
 |---|---|---|---|
 | *Dīrghāgama* | *Cháng āhán jīng* 《長阿含經》 | T01, no. 1 | Buddhayaśas and Zhu Fonian |
 | *Madhyamāgama* / *Gautamī-sūtra* | *Zhōng āhán jīng* 《中阿含經》, *juan* 47 | T01, no. 26 | Gautama Saṅghadeva |
-| *Saṃyuktāgama* / SĀ 845, 874, 1039, 1044, 1108 | *Zá āhán jīng* 《雜阿含經》 | T02, no. 99 | Guṇabhadra |
+| *Saṃyuktāgama* / SĀ 845, 874, 1039, 1044, 1115 | *Zá āhán jīng* 《雜阿含經》 | T02, no. 99 | Guṇabhadra |
 | Alt. *Saṃyuktāgama* | *Biéyì zá āhán jīng* 《別譯雜阿含經》 | T02, no. 100 | unknown |
 | *Ekottarāgama* / *Bhadrika* chapter | *Zēngyī āhán jīng* 《增一阿含經》, *juan* 20 | T02, no. 125 | Gautama Saṅghadeva |
 | *Liù dù jí* | *Liù dù jí jīng* 《六度集經》 | T03, no. 152 | Kāng Sēnghuì |
