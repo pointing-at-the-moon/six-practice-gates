@@ -169,7 +169,7 @@ As for where this vertical axis ends — even when one has climbed to neither-pe
 
 [^8]: The southern Abhidharma counts the jhāna-factors as "five-three-two-two," diverging from the Sarvāstivāda "five-four-five-four"; and the demonstration that "five jhāna-factors" is a synthesis of the treatises rather than an enumeration in the discourses (the first-jhāna formula names only *vitakka*-and-*vicāra*, rapture and ease, while one-pointedness surfaces in the second-jhāna clause) — both belong to the part of this volume that treats the *Visuddhimagga*. The two schools agree on the items and order of what is shed; they differ only in count and degree.
 
-[^9]: *Dharmaskandha*, chapter on the absorptions, Taishō vol. 26, No. T1537, fascicle 6; translated by Xuanzang.
+[^9]: *Dharmaskandha*, chapter on the absorptions, Taishō vol. 26, No. T1537, fascicle 7; translated by Xuanzang.
 
 [^10]: *Madhyama Āgama*, the *Great Discourse on Causation*, Taishō vol. 1, No. T0026, fascicle 42; translated by Gautama Saṅghadeva. This discourse also carries the "stations of consciousness" framework, with a cosmological cast; this chapter takes its purely meditative sense, so the complete formula for the four formless is drawn from it, while the full picture of progressive cessation follows the *Saṃyukta Āgama*, discourse 474, below.
 
@@ -225,5 +225,5 @@ As for where this vertical axis ends — even when one has climbed to neither-pe
 *Paper:* SAMADHI-P04 · *The Four Jhānas and the Formless Attainments* · **SAMĀDHI · Part I · Pāli Roots**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* Citations from the *Madhyama Āgama* (T0026, fascicles 3 / 24 / 42), the *Saṃyukta Āgama* (T0099, fascicle 17, discourse 474), the *Abhidharmakośa* (T1558, fascicle 28), and the *Dharmaskandha* (T1537, fascicle 6) verified against the CBETA Electronic Tripiṭaka. Pāli references follow the standard numbering (DN 22; SN 36.11; Vinaya *Pārājika*, the *Verañjā* preamble) under Bhikkhu Sujato's CC0 SuttaCentral edition.
+*CBETA collation:* Citations from the *Madhyama Āgama* (T0026, fascicles 3 / 24 / 42), the *Saṃyukta Āgama* (T0099, fascicle 17, discourse 474), the *Abhidharmakośa* (T1558, fascicle 28), and the *Dharmaskandha* (T1537, fascicle 7) verified against the CBETA Electronic Tripiṭaka. Pāli references follow the standard numbering (DN 22; SN 36.11; Vinaya *Pārājika*, the *Verañjā* preamble) under Bhikkhu Sujato's CC0 SuttaCentral edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

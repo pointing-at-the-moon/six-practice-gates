@@ -175,7 +175,7 @@ Return to the inversion of the opening. Modern personalized practice takes self-
 
 [^10]: *Abhidharma-mahāvibhāṣā-śāstra*, fascicle 74, "Again, two kinds of contemplation of form are, for entering the Buddha-Dharma, gateways to the deathless — namely, the contemplation of foulness and mindfulness of breathing," translated by Xuanzang, Taishō vol. 27, No. T1545.
 
-[^11]: *Abhidharmakośa-bhāṣya*, fascicle 22, the rationale that mindfulness of breathing has "few objects" and "turns at the inner door" and so stills scattered discursive thought, while the contemplation of foulness has "many objects" and "turns at the outer door," with the closing "by these two gateways the mind comes to be concentrated," Taishō vol. 29, No. T1558.
+[^11]: *Abhidharmakośa-bhāṣya*, fascicle 22, the rationale that mindfulness of breathing has "few objects" and "turns at the inner door" and so stills scattered discursive thought, while the contemplation of foulness has "many objects" and "turns at the outer door," with the closing, in fascicle 23, "by these two gateways the mind comes to be concentrated," Taishō vol. 29, No. T1558.
 
 [^12]: *Abhidharma-mahāvibhāṣā-śāstra*, fascicle 127, "the true gateway to the deathless … the contemplation of foulness contemplates derived matter; mindfulness of breathing contemplates the primary elements," Taishō vol. 27, No. T1545.
 

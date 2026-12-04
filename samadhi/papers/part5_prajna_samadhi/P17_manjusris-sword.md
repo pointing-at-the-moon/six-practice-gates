@@ -174,7 +174,7 @@ Cut until there is no sword to grasp; where dharma-attachment is severed, the ma
 
 [^4]: *Mahāprajñāpāramitā-śāstra* (大智度論), fasc. 50, Taishō vol. 25, no. T1509, pp. 417c–418a. The sense of the treatise: the gross afflictions are first subdued by the power of merit and precept-keeping; what then remains is only the subtle residue of craving, view, and conceit, and prajñā turns to treat the *view of dharmas* and *view of nirvāṇa*. Given here as a summary of the treatise's sense, not a verbatim transcription.
 
-[^5]: *Mahāprajñāpāramitā-śāstra* (大智度論), fasc. 47, Taishō vol. 25, no. T1509, p. 361c. Dharma-attachment (*dharma-rāga*) is a subtle loving attachment toward the wholesome dharma, nirvāṇa, emptiness, and one's own attainment, distinct from ordinary craving; its gauge is "exquisite within the human-and-deva range, a burden at the patience of the unborn" — exquisite at the lower level, a burden only at the extreme.
+[^5]: *Mahāprajñāpāramitā-śāstra* (大智度論), fasc. 41, Taishō vol. 25, no. T1509, pp. 361c–362a. Dharma-attachment (*dharma-rāga*) is a subtle loving attachment toward the wholesome dharma, nirvāṇa, emptiness, and one's own attainment, distinct from ordinary craving; its gauge is "exquisite within the human-and-deva range, a burden at the patience of the unborn" — exquisite at the lower level, a burden only at the extreme.
 
 [^6]: This distinction is a key firewall of the paper: the "love" of dharma-attachment is not the love of the five worldly desires but a hidden attachment to "the good." Readers should take particular care not to construe it as ordinary craving.
 

@@ -74,7 +74,7 @@ The second thing worth stopping over is a translation-trap lodged in the terms. 
 
 Now to this section's real question: why are these five (seven factors) bound into one sheaf and called "hindrances"?
 
-The key is in the word "hindrance" (蓋, *nīvaraṇa*) itself. The *Mahāvibhāṣā*, fascicle 34, gives a spare gloss:
+The key is in the word "hindrance" (蓋, *nīvaraṇa*) itself. The *Mahāvibhāṣā*, fascicle 38, gives a spare gloss:
 
 > "The sense of covering is the sense of hindrance; the sense of binding is the sense of fetter … all the defilements can cover and obstruct the noble path and the roots of good that prepare for it, and therefore all are called hindrances."[^3]
 
@@ -214,7 +214,7 @@ What remains is left to the next part. If concentration is "the stilling of the 
 
 [^2]: *Abhidharmakośa-bhāṣya*, fascicle 4, "remorse is what regret rests upon," Taishō vol. 29, No. T1558. "Remorse" (惡作, *kukkucca*) means regret, not "doing evil."
 
-[^3]: *Abhidharma-mahāvibhāṣā-śāstra* (《阿毘達磨大毘婆沙論》), fascicle 34, "the sense of covering is the sense of hindrance; the sense of binding is the sense of fetter … all the defilements can cover and obstruct the noble path and the roots of good that prepare for it, and therefore all are called hindrances," composed by the five hundred great arhats, translated by Xuanzang (Tang), Taishō vol. 27, No. T1545.
+[^3]: *Abhidharma-mahāvibhāṣā-śāstra* (《阿毘達磨大毘婆沙論》), fascicle 38, "the sense of covering is the sense of hindrance; the sense of binding is the sense of fetter … all the defilements can cover and obstruct the noble path and the roots of good that prepare for it, and therefore all are called hindrances," composed by the five hundred great arhats, translated by Xuanzang (Tang), Taishō vol. 27, No. T1545.
 
 [^4]: *Abhidharma-saṅgītiparyāya-pādaśāstra* (《阿毘達磨集異門足論》), fascicle 12, the eight senses of "hindrance" — it "obstructs, screens, presses down, conceals, covers, veils, entangles, and wraps" the mind — spoken by Śāriputra, translated by Xuanzang (Tang), Taishō vol. 26, No. T1536.
 
@@ -234,11 +234,11 @@ What remains is left to the next part. If concentration is "the stilling of the 
 
 [^12]: *Vimuttimagga* (《解脫道論》), fascicle 4, "one-pointedness is the antidote to sensual desire; rapture is the antidote to ill-will; applied thought is the antidote to dullness-and-drowsiness; pleasure is the antidote to restlessness-and-remorse; sustained thought is the antidote to doubt," attributed to "what is stated in the Tipiṭaka," composed by Upatissa, translated by Saṅghapāla (Liang), Taishō vol. 32, No. T1648. This per-factor pairing is identical to that of the *Visuddhimagga*'s fourth chapter; it is the Southern model and is not to be hung on the *Kośa* or the *Vibhāṣā*.
 
-[^13]: *Vimuttimagga*, fascicle 4, "by the first jhāna one severs the five hindrances; by the second, applied-and-sustained thought; by the third, rapture; by the fourth, pleasure," Taishō vol. 32, No. T1648.
+[^13]: *Vimuttimagga*, fascicle 1, "by the first jhāna one severs the five hindrances; by the second, applied-and-sustained thought; by the third, rapture; by the fourth, pleasure," Taishō vol. 32, No. T1648.
 
 [^14]: *Abhidharmakośa-bhāṣya*, fascicle 21, the five hindrances obstructing concentration in sequential blocks (sensual desire and ill-will obstruct the mind about to enter concentration; dullness-and-drowsiness and restlessness-and-remorse obstruct, respectively in order, śamatha and vipaśyanā; doubt obstructs the discernment of dharmas at the emerging from concentration), Taishō vol. 29, No. T1558. This is the Northern sequential-block model; its juxtaposition with the Southern per-factor pairing is this chapter's synthesis, not the original wording of either treatise.
 
-[^15]: *Vimuttimagga*, fascicle 4 (the five releases: by suppression / by the opposite / by severance / by tranquillization / by escape), "one who, practicing now, suppresses the hindrances by the first jhāna — this is called release by suppression … as for release by severance, one cultivates the supramundane path, which can extinguish the remaining fetters," Taishō vol. 32, No. T1648.
+[^15]: *Vimuttimagga*, fascicle 1 (the five releases: by suppression / by the opposite / by severance / by tranquillization / by escape), "one who, practicing now, suppresses the hindrances by the first jhāna — this is called release by suppression … as for release by severance, one cultivates the supramundane path, which can extinguish the remaining fetters," Taishō vol. 32, No. T1648.
 
 [^16]: *Abhidharmakośa-bhāṣya*, fascicle 24, "only the undefiled path can free one from attachment to the peak of existence — not the defiled path," Taishō vol. 29, No. T1558.
 
@@ -253,9 +253,9 @@ What remains is left to the next part. If concentration is "the stilling of the 
 - *Dīrgha Āgama* (《長阿含經》), fascicle 17 (the *Poṭṭhapāda Sutta*), translated by Buddhayaśas and Zhu Fonian (Later Qin), Taishō vol. 1, No. T0001.
 - *Madhyama Āgama* (《中阿含經》), fascicle 48 (the *Assapura* discourse), fascicle 49 (the *Discourse on Knowing*), translated by Gautama Saṅghadeva (Eastern Jin), Taishō vol. 1, No. T0026.
 - *Saṃyukta Āgama* (《雜阿含經》), fascicles 26–27 (the awakening-factor *saṃyukta*, including discourses 706 / 707 / 708 / 725), translated by Guṇabhadra (Liu Song), Taishō vol. 2, No. T0099.
-- *Vimuttimagga* (《解脫道論》), fascicle 4, composed by Upatissa, translated by Saṅghapāla (Liang), Taishō vol. 32, No. T1648.
+- *Vimuttimagga* (《解脫道論》), fascicles 1 and 4, composed by Upatissa, translated by Saṅghapāla (Liang), Taishō vol. 32, No. T1648.
 - *Abhidharmakośa-bhāṣya* (《阿毘達磨俱舍論》), fascicles 21 and 24, composed by Vasubandhu, translated by Xuanzang (Tang), Taishō vol. 29, No. T1558.
-- *Abhidharma-mahāvibhāṣā-śāstra* (《阿毘達磨大毘婆沙論》), fascicle 34, translated by Xuanzang (Tang), Taishō vol. 27, No. T1545.
+- *Abhidharma-mahāvibhāṣā-śāstra* (《阿毘達磨大毘婆沙論》), fascicle 38, translated by Xuanzang (Tang), Taishō vol. 27, No. T1545.
 - *Abhidharma-saṅgītiparyāya-pādaśāstra* (《阿毘達磨集異門足論》), fascicle 12, spoken by Śāriputra, translated by Xuanzang (Tang), Taishō vol. 26, No. T1536.
 
 ### Pāli Parallels
@@ -282,5 +282,5 @@ What remains is left to the next part. If concentration is "the stilling of the 
 *Paper:* SAMADHI-P08 · *The Five Hindrances and What Jhāna Clears* · **SAMĀDHI · Part II · The Āgama View**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Six Practice Gates (六行門)
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* Citations from the *Dīrgha Āgama* (T0001, fascicle 17), the *Madhyama Āgama* (T0026, fascicles 48–49), the *Saṃyukta Āgama* (T0099, fascicles 26–27), the *Vimuttimagga* (T1648, fascicle 4), the *Abhidharmakośa-bhāṣya* (T1558, fascicles 21 / 24), the *Mahāvibhāṣā* (T1545, fascicle 34), and the *Saṅgītiparyāya* (T1536, fascicle 12) verified against the CBETA Electronic Tripiṭaka. Pāli references (DN 22 / MN 10 *nīvaraṇapabba* CC0; DN 9, MN 39, SN 46.55 named as parallels) follow Bhikkhu Sujato's CC0 SuttaCentral edition.
+*CBETA collation:* Citations from the *Dīrgha Āgama* (T0001, fascicle 17), the *Madhyama Āgama* (T0026, fascicles 48–49), the *Saṃyukta Āgama* (T0099, fascicles 26–27), the *Vimuttimagga* (T1648, fascicles 1 and 4), the *Abhidharmakośa-bhāṣya* (T1558, fascicles 21 / 24), the *Mahāvibhāṣā* (T1545, fascicle 38), and the *Saṅgītiparyāya* (T1536, fascicle 12) verified against the CBETA Electronic Tripiṭaka. Pāli references (DN 22 / MN 10 *nīvaraṇapabba* CC0; DN 9, MN 39, SN 46.55 named as parallels) follow Bhikkhu Sujato's CC0 SuttaCentral edition.
 *Repository:* https://github.com/pointing-at-the-moon/six-practice-gates

@@ -203,7 +203,7 @@ One mountain, two rulers — one measures the object, the other the mind. The gr
 
 ## Notes
 
-[^1]: *Yogācārabhūmi*, fascicle 13, the Ground of the Concentrated (*Samāhitā Bhūmi*), "What is calm abiding? It is the nine stages of mental abiding," tr. Xuanzang, Taishō vol. 30, No. 1579, p. 346b. This is the most compressed opening sentence of the paper, in keeping with the single-line chapter-head convention of the earlier chapters of this volume.
+[^1]: *Yogācārabhūmi*, fascicle 13, the Ground of the Concentrated (*Samāhitā Bhūmi*), "What is calm abiding? It is the nine stages of mental abiding," tr. Xuanzang, Taishō vol. 30, No. 1579, p. 346c. This is the most compressed opening sentence of the paper, in keeping with the single-line chapter-head convention of the earlier chapters of this volume.
 
 [^2]: *Yogācārabhūmi*, fascicle 1, the general listing of the seventeen grounds (*bhūmi*) in the Basic Section, Taishō vol. 30, No. 1579, p. 279a. Among the seventeen, the Ground of the Concentrated is the sixth (the ground of concentration), the *Śrāvakabhūmi* the thirteenth, and the *Bodhisattvabhūmi* the fifteenth, all belonging to the Basic Section.
 
@@ -213,7 +213,7 @@ One mountain, two rulers — one measures the object, the other the mind. The gr
 
 [^5]: This treatise is Xuanzang's seventh-century rendering; its concentration-vocabulary runs "the perfection of dhyāna (靜慮波羅蜜多) / samādhi (三摩地) / śamatha (奢摩他) / vipaśyanā (毘鉢舍那)." The previous chapter's *Mahāprajñāpāramitā-śāstra* (No. 1509) is Kumārajīva's fifth-century rendering, with "the perfection of dhyāna (禪波羅蜜)." The two vocabularies must not be mixed; this paper cites the *Yogācārabhūmi* uniformly in Xuanzang's terms. Note too that this treatise writes "insight" as 毘鉢舍那 (with 鉢, not 缽); citations follow this throughout.
 
-[^6]: *Yogācārabhūmi*, fascicle 30, *Śrāvakabhūmi*, the root sentence dividing calm abiding and insight, Taishō vol. 30, No. 1579, p. 450b. "One-pointedness of mind" divides into the calm-abiding aspect (the nine stages of mental abiding) and the insight aspect (the four modes of discernment).
+[^6]: *Yogācārabhūmi*, fascicle 30, *Śrāvakabhūmi*, the root sentence dividing calm abiding and insight, Taishō vol. 30, No. 1579, p. 450c. "One-pointedness of mind" divides into the calm-abiding aspect (the nine stages of mental abiding) and the insight aspect (the four modes of discernment).
 
 [^7]: Ibid., the frame sentence of the nine stages of mental abiding, Taishō vol. 30, No. 1579, p. 450c.
 

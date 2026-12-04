@@ -131,9 +131,9 @@ To be parted from both poles is exactly the effect of discerning wisdom.
 
 [^4]: *Madhyama-āgama* (*Zhōng āhán jīng*), fascicle 25, the threefold test of gratification–danger–escape: "What is the gratification of desires? What is the danger of desires? What is the escape from desires? …" T0026, p. 0584c22. The *Saṃyukta-āgama*'s group on the five aggregates of clinging carries a corresponding triad of "gratification, danger, departure"; the page here follows the *Madhyama-āgama*, the *Saṃyukta-āgama* parallel being referenced by its group.
 
-[^5]: *Móhē zhǐguān*, fascicle 1: "The four *dhyānas* are root, blind-attainment, and relished *dhyāna*; common to ordinary and sage alike, gained by slight cultivation. The Distinctive Dharmas alone retain some discerning wisdom — neither relished nor blindly attained." T1911, p. 0118a17.
+[^5]: *Móhē zhǐguān*, fascicle 9: "The four *dhyānas* are root, blind-attainment, and relished *dhyāna*; common to ordinary and sage alike, gained by slight cultivation. The Distinctive Dharmas alone retain some discerning wisdom — neither relished nor blindly attained." T1911, p. 0118a17.
 
-[^6]: *Móhē zhǐguān*, fascicle 1, on the depth of the tenfold contemplation: "not what the blind-attainment dhyāna-master or the text-reciting Dharma-master can know." T1911, p. 0052b16.
+[^6]: *Móhē zhǐguān*, fascicle 5, on the depth of the tenfold contemplation: "not what the blind-attainment dhyāna-master or the text-reciting Dharma-master can know." T1911, p. 0052b16.
 
 [^7]: *Collected Works of Yongjia* (*Yǒngjiā jí*): "Cultivate concentration alone, and concentration grown long sinks; study wisdom alone, and wisdom in excess stirs the mind." T2013, p. 0388a04.
 
