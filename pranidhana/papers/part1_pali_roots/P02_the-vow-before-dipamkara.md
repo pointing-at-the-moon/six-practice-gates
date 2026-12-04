@@ -105,7 +105,7 @@ The weight of this line is immense. It says: at the very moment of "the first ar
 
 This is stated with still finer precision in the *śāstra*'s division of the "three incalculable aeons." The treatise distinguishes the bodhisattva's stages across the differing aeons, and its decisive turning-point lies in the *manner* in which the vow is expressed:[^9]
 
-> "(In the second incalculable aeon) the mind can know 'I shall surely become a Buddha,' yet the mouth does not declare it; (in the third incalculable aeon) the mouth utters it of itself, without fear or hesitation: 'I, in a future age, shall become a Buddha.'"
+> "In the second incalculable aeon, the mind can know 'I shall surely become a Buddha,' yet the mouth does not declare 'I shall become a Buddha'; in the third incalculable aeon, the mind knows with full clarity that it will become a Buddha, and the mouth utters it of itself, without fear or hesitation: 'I, in a future age, shall become a Buddha.'"
 
 Feel the turn carefully. In the second incalculable aeon, the bodhisattva "knows in the heart that he will surely become a Buddha, but does not yet dare to declare it aloud"; only in the third does he "of his own mouth utter the words, without any fear or hesitation: I shall become a Buddha in a future age." This shift from "the heart knows" to "the mouth declares" is treated by the author of the treatise as a major marker of stage.
 

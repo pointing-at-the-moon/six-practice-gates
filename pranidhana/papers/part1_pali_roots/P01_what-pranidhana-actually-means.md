@@ -109,7 +109,7 @@ To read *primal vow* flatly as *the vow he made* erases the word *primal*, and e
 
 ### 3.4 Re-Direction, Not Hand-Over
 
-Return to transference. §2.3 has already shown the limiting clause: *the substance of the good cannot be given to another; what can be given is its fruit.*[^4] This limit is decisive for the argument, because it determines whether transference — and the gate of vows as a whole — can hold the line of *no transaction*.
+Return to transference. §2.3 has already shown the limiting clause: *what can be given is its fruit … the substance of the good cannot be given to another.*[^4] This limit is decisive for the argument, because it determines whether transference — and the gate of vows as a whole — can hold the line of *no transaction*.
 
 Imagine the common picture of transference: merit as a bank balance, transference as a wire transfer, by which I move the merit in my account into yours. The picture is seductive because it is intuitive, quantifiable, with a giver and a receiver. But the treatises plainly deny it: the substance of the good cannot be handed over. Once a wholesome root arises in my continuum, it is a fact of my continuum and cannot change hands like money; what can be turned is only the *orientation of the fruit* its future ripening will tend toward. So the true form of transference is not the *transfer of a thing* but the *re-direction of an aim* — I do not send my merit to beings; I take the ripened fruit of the virtue I have accumulated and re-aim it toward beings and *bodhi*, no longer aiming it at my own ease.
 
@@ -165,7 +165,7 @@ But its structure is transactional: place the order, await delivery — the whol
 
 [^3]: *Upāsaka-śīla-sūtra* (《優婆塞戒經》), fascicle 7, *Chapter on the Five Precepts* (五戒品第二十二), translated by Dharmakṣema (Northern Liang), Taishō Tripiṭaka vol. 24, no. 1488, p. 1070a. This chapter cites it only for the receiving-and-holding, decisive-undertaking sense of *making the undertaking / receiving from another*, and does not address the institution or ritual of precept-reception.
 
-[^4]: *Mahāprajñāpāramitā-śāstra* (《大智度論》), *Chapter on Transference through Sympathetic Joy*, Taishō Tripiṭaka vol. 25, no. 1509, pp. 487c–488a. *The substance of the good cannot be given to another; what can be given is its fruit* is the limiting clause for transference as *re-direction of an aim rather than transfer of a thing*.
+[^4]: *Mahāprajñāpāramitā-śāstra* (《大智度論》), *Chapter on Transference through Sympathetic Joy*, Taishō Tripiṭaka vol. 25, no. 1509, pp. 487c–488a. *What can be given is its fruit … the substance of the good cannot be given to another* is the limiting clause for transference as *re-direction of an aim rather than transfer of a thing*.
 
 [^5]: *Avataṃsaka-sūtra* (《大方廣佛華嚴經》, 80-fascicle recension), fascicle 23, *Chapter on the Ten Transferences*, translated by Śikṣānanda (Tang), Taishō Tripiṭaka vol. 10, no. 0279, p. 126b. The *is not called transference / is called transference* criterion turns on whether the object of intention extends to all beings; the rendering here is a summary of that sense. The full doctrine of transference is treated in a later chapter of this volume (P15, *Universal Transference*).
 
